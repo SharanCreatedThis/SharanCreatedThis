@@ -437,7 +437,7 @@ export const RELEASE = {
     "bytes": 84088723,
     "date": "2026-10-06"
   },
-  "windows": "2.3.1"
+  "windows": "2.3.2"
 };
 
-export const GENERATED_AT = "2026-10-09";
+export const GENERATED_AT = "2026-12-02";
