@@ -432,10 +432,10 @@ export const ARTWORK = {"plain":75,"connected":75,"complete":75};
 
 export const RELEASE = {
   "macOS": {
-    "version": "2.3.1",
+    "version": "2.3.2",
     "minimumSystem": "14.0",
-    "bytes": 84088723,
-    "date": "2026-10-06"
+    "bytes": 84132109,
+    "date": "2026-12-02"
   },
   "windows": "2.3.2"
 };

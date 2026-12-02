@@ -17,6 +17,33 @@ export const RELEASES: Release[] = [
     "product": "hangly",
     "name": "Hangly",
     "platform": "macOS",
+    "version": "2.3.2",
+    "date": "2026-12-02",
+    "minimumSystem": "14.0",
+    "bytes": 84132109,
+    "notes": [
+      {
+        "kind": "point",
+        "text": "Hangly stays put while the charm is hidden. Switching the charm off, or letting it step aside for full-screen video, could let macOS quit Hangly in the background, taking the menu bar icon and updates with it. Now it keeps running and the charm comes back when you want it."
+      }
+    ],
+    "notesUrl": ""
+  },
+  {
+    "product": "hangly",
+    "name": "Hangly",
+    "platform": "Windows",
+    "version": "2.3.2",
+    "date": "2026-12-02",
+    "minimumSystem": "10.0",
+    "bytes": 0,
+    "notes": [],
+    "notesUrl": "https://github.com/SharanCreatedThis/Hangly-Windows/releases/tag/v2.3.2"
+  },
+  {
+    "product": "hangly",
+    "name": "Hangly",
+    "platform": "macOS",
     "version": "2.3.1",
     "date": "2026-10-06",
     "minimumSystem": "14.0",
@@ -74,17 +101,6 @@ export const RELEASES: Release[] = [
     "notesUrl": ""
   },
   {
-    "product": "hangly",
-    "name": "Hangly",
-    "platform": "macOS",
-    "version": "2.2.0",
-    "date": "2026-10-02",
-    "minimumSystem": "14.0",
-    "bytes": 81148821,
-    "notes": [],
-    "notesUrl": ""
-  },
-  {
     "product": "vision",
     "name": "Vision",
     "platform": "macOS",
@@ -94,16 +110,5 @@ export const RELEASES: Release[] = [
     "bytes": 17851522,
     "notes": [],
     "notesUrl": "https://www.sharancreatedthis.in/products/vision/release-notes.html"
-  },
-  {
-    "product": "hangly",
-    "name": "Hangly",
-    "platform": "Windows",
-    "version": "2.3.2",
-    "date": "",
-    "minimumSystem": "10.0",
-    "bytes": 0,
-    "notes": [],
-    "notesUrl": "https://github.com/SharanCreatedThis/Hangly-Windows/releases/tag/v2.3.2"
   }
 ];
