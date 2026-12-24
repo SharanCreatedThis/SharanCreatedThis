@@ -62,7 +62,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "What is a desktop charm?",
-        a: "A desktop charm is a small ornament that hangs on your screen the way a charm hangs from a rear-view mirror or a doorway. Unlike a desktop pet, it does not wander, demand feeding or interrupt you — it simply hangs there and sways. The appeal is closer to a keepsake than to a game.",
+        a: "A desktop charm is a small ornament that hangs on your screen the way a charm hangs from a rear-view mirror or a doorway. Unlike a desktop pet, it does not wander, demand feeding or interrupt you – it simply hangs there and sways. The appeal is closer to a keepsake than to a game.",
       },
       {
         q: "What platforms does Hangly support?",
@@ -83,7 +83,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         q: "How large is the download?",
         ownedBy: { path: "/products/hangly/stats", label: "the statistics page" },
-        a: "The macOS disk image is about 33 MB. The Windows installers are around 130 MB, because they bundle their runtime.",
+        a: "Check the statistics page for the current macOS disk image size. The Windows installers bundle their runtime.",
       },
     ],
   },
@@ -93,7 +93,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     faqs: [
       {
         q: "Does Hangly get in the way of my work?",
-        a: "No. The charm sits above your windows but ignores clicks — anything you click goes to the window underneath. It occupies a strip at the top of the screen that most applications leave empty.",
+        a: "No. The charm sits above your windows but ignores clicks – anything you click goes to the window underneath. It occupies a strip at the top of the screen that most applications leave empty.",
       },
       {
         q: "Can I move the charm?",
@@ -105,7 +105,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Can I use my own image as a charm?",
-        a: "Yes. Turn any image into a charm and hang it — a photo, a logo, something you drew. That is the feature most people keep.",
+        a: "Yes. Turn any image into a charm and hang it – a photo, a logo, something you drew. That is the feature most people keep.",
       },
       {
         q: "Can I change the cord?",
@@ -182,7 +182,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         q: "What is the difference between a desktop charm and a desktop pet?",
         ownedBy: { path: "/guides/best-desktop-charm-apps-for-mac", label: "the charm apps guide" },
-        a: "A desktop pet — Desktop Goose, Shimeji, Oneko, a Dockling — moves around your screen, reacts to you and sometimes interrupts deliberately. A desktop charm stays where you hang it. If you want company, take a pet. If you want something that makes the screen feel yours without ever demanding attention, take a charm.",
+        a: "A desktop pet – Desktop Goose, Shimeji, Oneko, a Dockling – moves around your screen, reacts to you and sometimes interrupts deliberately. A desktop charm stays where you hang it. If you want company, take a pet. If you want something that makes the screen feel yours without ever demanding attention, take a charm.",
       },
       {
         q: "Is Hangly a good Desktop Goose alternative?",
@@ -192,7 +192,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         q: "Is Hangly a Shimeji alternative?",
         ownedBy: { path: "/compare/shimeji", label: "the Shimeji comparison" },
-        a: "Partly. Shimeji characters climb windows and drag them about; Hangly's charms hang from a fixed point. Both let you bring your own artwork. Choose Shimeji for an animated character that roams, Hangly for an ornament that stays put — and note that Shimeji is largely a browser extension now, while Hangly is a native desktop app.",
+        a: "Partly. Shimeji characters climb windows and drag them about; Hangly's charms hang from a fixed point. Both let you bring your own artwork. Choose Shimeji for an animated character that roams, Hangly for an ornament that stays put – and note that Shimeji is largely a browser extension now, while Hangly is a native desktop app.",
       },
       {
         q: "Is Hangly a RunCat alternative?",
@@ -205,11 +205,11 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "How is Hangly different from Screen Dangle?",
-        a: "Screen Dangle is also free and also covers Mac and Windows. Hangly's difference is the collections — Marvel, DC, BTS, Spirituality, protection charms — and turning your own images into charms. Screen Dangle leans towards a customisation studio; Hangly towards a library you pick from.",
+        a: "Screen Dangle is also free and also covers Mac and Windows. Hangly's difference is the collections – Marvel, DC, BTS, Spirituality, protection charms – and turning your own images into charms. Screen Dangle leans towards a customisation studio; Hangly towards a library you pick from.",
       },
       {
         q: "How is Hangly different from Drishti Dangle?",
-        a: "Drishti Dangle focuses on Indian-inspired charms and musical wind chimes and costs ₹99. Hangly includes Indian charms — Nazar, Drishti Bommai, Vel, Vinayagar, Om, temple bell — among its 21 collections, and is free.",
+        a: "Drishti Dangle focuses on Indian-inspired charms and musical wind chimes and costs ₹99. Hangly includes Indian charms – Nazar, Drishti Bommai, Vel, Vinayagar, Om, temple bell – among its 21 collections, and is free.",
       },
       {
         q: "How is Hangly different from Dockling?",
@@ -221,7 +221,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Is there a free desktop charm app for Windows?",
-        a: "Yes — Hangly is free on Windows, including a native ARM64 build. Most apps in this category are Mac-only or charge for the Windows version.",
+        a: "Yes – Hangly is free on Windows, including a native ARM64 build. Most apps in this category are Mac-only or charge for the Windows version.",
       },
       {
         q: "What is the best free Mac desktop decoration app?",
@@ -239,7 +239,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "The charm is in the way of my menu bar. Can I move it?",
-        a: "Yes — drag it sideways along the top of the screen to any position you prefer.",
+        a: "Yes – drag it sideways along the top of the screen to any position you prefer.",
       },
       {
         q: "Hangly will not open on my Mac. What now?",
@@ -260,7 +260,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Will there be more charms?",
-        a: "Yes. 161 charms ship today across 21 collections, and more are planned. Requests are welcome — a named character or a specific cultural symbol is far more actionable than a category.",
+        a: "Yes. 161 charms ship today across 21 collections, and more are planned. Requests are welcome – a named character or a specific cultural symbol is far more actionable than a category.",
       },
       {
         q: "Does Hangly work offline?",

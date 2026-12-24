@@ -196,7 +196,7 @@ export function GuidePage({ slug }: { slug: string }) {
             ))}
           </div>
           <p className="comparison-checked">
-            Every product read from its own site on {g.checked}. Products change — check before deciding.
+            Every product read from its own site on {g.checked}. Products change – check before deciding.
           </p>
         </section>
 

@@ -8,7 +8,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const TITLE = "Guides: Desktop Charms, Pets and Mac Customisation";
 const DESCRIPTION =
-  "Guides to desktop charm apps, desktop pets and menu bar customisation for Mac — plus alternatives to Lucky Dangle, Screen Dangle, Desktop Goose and Charmly.";
+  "Guides to desktop charm apps, desktop pets and menu bar customisation for Mac – plus alternatives to Lucky Dangle, Screen Dangle, Desktop Goose and Charmly.";
 
 export const metadata: Metadata = {
   title: TITLE,

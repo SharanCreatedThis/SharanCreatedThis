@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 type Step = { name: string; text: string };
 
 const MAC_STEPS: Step[] = [
-  { name: "Download the disk image", text: "Open the download page and choose macOS. The file is a .dmg of about 33 MB and there is one build for every Mac — Apple Silicon and Intel alike." },
+  { name: "Download the disk image", text: "Open the download page and choose macOS. The same .dmg works on Apple Silicon and Intel Macs. Check the Mac download page for the current file size." },
   { name: "Open the disk image", text: "Double-click the downloaded .dmg. A window opens showing the Hangly app beside a shortcut to your Applications folder." },
   { name: "Drag Hangly into Applications", text: "Drag the app icon onto the Applications shortcut. Copying takes a second or two." },
   { name: "Eject the disk image", text: "Click the eject arrow beside the mounted image in the Finder sidebar, then move the downloaded .dmg to the Trash. Nothing needs it again." },
@@ -34,7 +34,7 @@ const MAC_STEPS: Step[] = [
 ];
 
 const WINDOWS_STEPS: Step[] = [
-  { name: "Check your processor", text: "Open Settings, then System, then About, and read System type. An ARM-based processor needs the ARM64 build; anything else needs x64. Do not rely on the browser's guess — a Windows-on-ARM machine reports itself as x64." },
+  { name: "Check your processor", text: "Open Settings, then System, then About, and read System type. An ARM-based processor needs the ARM64 build; anything else needs x64. Do not rely on the browser's guess – a Windows-on-ARM machine reports itself as x64." },
   { name: "Download the installer", text: "Take the matching build from the Windows download page. It is a Setup .exe published on the project's GitHub releases." },
   { name: "Run it past SmartScreen", text: "Windows may show a blue \"Windows protected your PC\" panel, because the build is not code-signed yet. Choose More info, then Run anyway." },
   { name: "Let the installer finish", text: "Velopack installs Hangly for the current user and starts it. There is nothing to choose and no bundled extras." },
@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     q: "The charm is not on my screen after installing. Where is it?",
-    a: "Check the menu bar on a Mac or the system tray on Windows — the app is running if its icon is there. If you have more than one display, the charm may be hanging on the other one; the Customize window lets you place it.",
+    a: "Check the menu bar on a Mac or the system tray on Windows – the app is running if its icon is there. If you have more than one display, the charm may be hanging on the other one; the Customize window lets you place it.",
   },
   {
     q: "Will Hangly get in the way of what I am clicking?",
@@ -146,7 +146,7 @@ export default function InstallPage() {
         </header>
 
         <QuickAnswer>
-          On a Mac, open the downloaded disk image, drag Hangly into Applications and launch it — it
+          On a Mac, open the downloaded disk image, drag Hangly into Applications and launch it – it
           is notarised, so nothing warns you. On Windows, check Settings → System → About for your
           processor type, take the matching build, and choose More info then Run anyway when
           SmartScreen appears. Neither platform needs an account or administrator rights.
@@ -155,7 +155,7 @@ export default function InstallPage() {
         <KeyTakeaways
           points={[
             "Mac: open the .dmg, drag to Applications, launch. No warning.",
-            "Windows: check System type first — ARM64 or x64 is not something to guess at",
+            "Windows: check System type first – ARM64 or x64 is not something to guess at",
             "Windows shows one SmartScreen warning, because the build is not signed yet",
             "Neither install needs an account, a licence key or administrator rights",
             "Both builds update themselves afterwards",
@@ -173,7 +173,7 @@ export default function InstallPage() {
           <p>
             <strong>Nothing appeared after launching.</strong> Look for the Hangly icon in the menu
             bar or the system tray. If it is there, the app is running and the charm is probably on
-            another display — open Customize and place it.
+            another display – open Customize and place it.
           </p>
           <p>
             <strong>macOS says the app is damaged.</strong> Almost always an interrupted download
@@ -186,7 +186,7 @@ export default function InstallPage() {
             whoever manages the machine, and there is no way around it from this side.
           </p>
           <p>
-            <strong>The charm blocks a click.</strong> It should not — it is click-through on both
+            <strong>The charm blocks a click.</strong> It should not – it is click-through on both
             platforms. If it does, that is a bug worth reporting from the{" "}
             <Link href="/contact">contact page</Link>.
           </p>

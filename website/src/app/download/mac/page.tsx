@@ -10,7 +10,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/download/mac";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Download Hangly for Mac — Free, macOS 14+";
+const TITLE = "Download Hangly for Mac – Free, macOS 14+";
 const DESCRIPTION =
   "The macOS build of Hangly: universal for Apple Silicon and Intel, signed and notarised, and free. What it needs, how large it is, and what happens on first launch.";
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 const build = BUILDS.mac;
 const release = RELEASES.find((r) => r.product === "hangly" && r.platform === "macOS");
-const size = release?.bytes ? `${Math.round(release.bytes / 1_000_000)} MB` : "about 33 MB";
+const size = release?.bytes ? `${Math.round(release.bytes / 1_000_000)} MB` : "universal";
 
 const FAQS = [
   {
@@ -103,17 +103,15 @@ export default function DownloadMacPage() {
             `Version ${release?.version ?? "2.0.0"}, ${size}, free`,
             "Needs macOS 14 Sonoma or newer",
             "Universal: Apple Silicon and Intel, no Rosetta",
-            "Signed and notarised — no unidentified-developer warning",
-            "Updates weekly through Sparkle, in the background",
+            "Signed and notarised – no unidentified-developer warning",
+            "Checks for updates through Sparkle",
           ]}
         />
 
         <section aria-labelledby="mac-req">
           <h2 id="mac-req">Requirements</h2>
           <p>
-            macOS 14 Sonoma or newer, on any Mac Apple has shipped with it. {build.architecture} The
-            app draws its charms as vectors rather than shipping a bitmap of each one, which is why
-            a 30-charm app is a {size} download rather than the 89 MB it used to be.
+            macOS 14 Sonoma or newer, on any Mac Apple has shipped with it. {build.architecture}
           </p>
           <p>
             It runs as an ordinary app, not a system extension and not a background daemon. There is
@@ -137,7 +135,7 @@ export default function DownloadMacPage() {
           <p>{build.updater}</p>
           <p>
             Every release is listed on the <Link href="/changelog">changelog</Link>, which is
-            generated from the same feed the updater reads — so the page and the update can never
+            generated from the same feed the updater reads – so the page and the update can never
             disagree about what changed.
           </p>
         </section>

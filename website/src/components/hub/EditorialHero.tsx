@@ -59,7 +59,7 @@ export function EditorialHero() {
             <span className="editorial-title-line">this.</span>
           </h1>
           <Link className="editorial-button" href="/portfolio">
-            Explore my world <ArrowUpRight size={16} />
+            See my work <ArrowUpRight size={16} />
           </Link>
         </div>
         <aside className="editorial-note">
@@ -73,11 +73,10 @@ export function EditorialHero() {
             Always creating.
           </h2>
           <p>
-            Films. Photography.
+            AI tools and experiments.
             <br />
-            Design. Software.
-            <br />
-            One connected creative world.
+            Films and desktop apps.
+
           </p>
         </aside>
         <div className="editorial-stats">

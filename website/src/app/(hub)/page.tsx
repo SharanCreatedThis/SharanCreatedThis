@@ -21,13 +21,13 @@ export default function Home() {
           <BrandMark />
         </span>
         <p>
-          One person.
+          Creative Technologist.
           <br />
-          <span>A whole world of possibilities.</span>
+          <span>AI Creator.</span>
         </p>
         <div>
-          From the first frame to the final line of code.
-          <br />I make things that move people.
+          I build AI tools and make films.
+          <br />From Stone Portraits to Hangly and Vision.
         </div>
       </section>
       <Worlds />

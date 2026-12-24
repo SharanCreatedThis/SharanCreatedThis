@@ -16,13 +16,13 @@ export default function About() {
           <Label>THE PERSON BEHIND THE PIXELS</Label>
           <h1>
             I’m Sharan.
-            <br />I make
+            <br />I make tools
             <br />
-            <span className="red">things happen.</span>
+            <span className="red">and films.</span>
           </h1>
           <p>
-            A filmmaker’s eye. A designer’s instinct.
-            <br />A builder’s curiosity.
+            Creative Technologist &amp; AI Creator.
+            <br />Based in India and planning a move to Dubai.
           </p>
         </div>
         <figure className="about-portrait">
@@ -48,13 +48,13 @@ export default function About() {
         <Label>01 / WHO I AM</Label>
         <Reveal>
           <h2>
-            I don’t think in job titles.
-            <br />I think in <span className="red">possibilities.</span>
+            I make films.
+            <br />I also build <span className="red">AI tools.</span>
           </h2>
           <p>
-            Filmmaking, photography, creative direction, design, branding, and
-            software. Different tools for the same impulse: to bring an idea
-            into the world.
+            In Chennai, I filmed artists at Cholamandal Artists’ Village for Stone Portraits.
+            In the edit, their voices set the pace. I bring that ear for timing to software,
+            right down to the swing of a charm in Hangly.
           </p>
         </Reveal>
       </section>
@@ -67,9 +67,9 @@ export default function About() {
             <span className="muted">Others need code.</span>
           </h2>
           <p>
-            What matters is finding the right form. A documentary that makes you
-            pause. A visual identity that feels right. A tiny Mac companion that
-            makes an ordinary day a little more playful.
+            One of my AI experiments is Vision, a Mac project adapted from Glance.
+            I wanted to see how a face scan could feel natural while the recognition
+            runs on the device. The interface shows when the camera is looking for a face.
           </p>
         </Reveal>
       </section>

@@ -1,7 +1,7 @@
 {
   "name": "Hangly",
-  "installs": "40,000+",
-  "installsEvidence": "Hangly's installation registry: 43,312 installations on 9 Oct 2026 (macOS and Windows, including 4,648 since uninstalled). Installations, not people. Restate only from a newer count.",
+  "installs": "100,000+",
+  "installsEvidence": "100,000+ cumulative installations confirmed by Sharan, December 2026. Earlier registry snapshot: 43,312 installations on 9 Oct 2026 (macOS and Windows, including 4,648 since uninstalled). Installations, not people. Restate only from a newer count.",
   "platforms": {
     "mac": {
       "label": "macOS",
@@ -88,6 +88,6 @@
     "seasonalCharms": 0
   },
   "marketing": {
-    "installs": "40,000+"
+    "installs": "100,000+"
   }
 }

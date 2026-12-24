@@ -239,7 +239,7 @@ export default function Notifications() {
 
           <label className="ntf-switch">
             <input type="checkbox" checked={draft.audience === "test"} onChange={(e) => set("audience", e.target.checked ? "test" : "all")} />
-            <span>Testers only — shown just on installs marked as testers, to check it first.</span>
+            <span>Testers only – shown just on installs marked as testers, to check it first.</span>
           </label>
 
           <div className="ntf-actions">
@@ -319,12 +319,12 @@ const count = new Intl.NumberFormat("en-IN");
 
 /** Seen, clicked and CTR for one broadcast; dashes until Google Analytics has reported it. */
 function PerformanceCells({ perf }: { perf?: Performance }) {
-  if (!perf) return <><td className="num adm-muted">—</td><td className="num adm-muted">—</td><td className="num adm-muted">—</td></>;
+  if (!perf) return <><td className="num adm-muted">–</td><td className="num adm-muted">–</td><td className="num adm-muted">–</td></>;
   return (
     <>
       <td className="num">{count.format(perf.shownUsers)}</td>
       <td className="num">{count.format(perf.clickedUsers)}</td>
-      <td className="num"><strong>{perf.shownUsers > 0 ? `${(perf.ctr * 100).toFixed(perf.ctr < 0.1 ? 1 : 0)}%` : "—"}</strong></td>
+      <td className="num"><strong>{perf.shownUsers > 0 ? `${(perf.ctr * 100).toFixed(perf.ctr < 0.1 ? 1 : 0)}%` : "–"}</strong></td>
     </>
   );
 }
@@ -336,7 +336,7 @@ function StatsNote({ stats }: { stats: StatsDoc | null }) {
     return (
       <p className="adm-muted adm-note">
         Seen and Clicked are installations, from Google Analytics, updated hourly (
-        {stats?.computedAt ? when(stats.computedAt) : "—"}). Analytics can take up to a day to report an event.
+        {stats?.computedAt ? when(stats.computedAt) : "–"}). Analytics can take up to a day to report an event.
       </p>
     );
   }

@@ -12,9 +12,9 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 const PATH = "/charms/lucky";
 const URL_ = absoluteUrl(PATH);
 const CHARMS = luckyCharms();
-const TITLE = "Lucky & Protection Charms for Your Desktop — Free";
+const TITLE = "Lucky & Protection Charms for Your Desktop – Free";
 const DESCRIPTION =
-  "The nazar, hamsa, daruma, maneki-neko, horseshoe and more — twelve cultural luck and protection charms that hang from your screen. Free on Mac and Windows.";
+  "The nazar, hamsa, daruma, maneki-neko, horseshoe and more – twelve cultural luck and protection charms that hang from your screen. Free on Mac and Windows.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -104,7 +104,7 @@ export default function LuckyCharmsPage() {
 
         <KeyTakeaways
           points={[
-            `All ${CHARMS.length} are free — no tier, no trial, no per-charm purchase`,
+            `All ${CHARMS.length} are free – no tier, no trial, no per-charm purchase`,
             "Six protection charms, four luck charms, two for the home",
             "Origins across Turkey, India, Japan, China, Egypt, Finland and Europe",
             "Each carries the meaning the app itself records, not a marketing line",
@@ -120,7 +120,7 @@ export default function LuckyCharmsPage() {
         <section aria-labelledby="what-others-charge">
           <h2 id="what-others-charge">What other apps charge for these</h2>
           <p>
-            These charms are the common ground of the whole category — the nazar in particular
+            These charms are the common ground of the whole category – the nazar in particular
             appears in almost every competing app. What differs is the price.
           </p>
           <div className="comparison-table-wrap">
@@ -141,7 +141,7 @@ export default function LuckyCharmsPage() {
           </div>
           <p className="comparison-checked">
             Competitor figures read from each product&apos;s own site on {COMPETITOR_CHARM_PRICING_CHECKED}.
-            Products change — check theirs before deciding. The full comparisons are on the{" "}
+            Products change – check theirs before deciding. The full comparisons are on the{" "}
             <Link href="/compare">compare page</Link>.
           </p>
         </section>
@@ -154,8 +154,8 @@ export default function LuckyCharmsPage() {
         </section>
 
         <InShort>
-          Twelve cultural charms — {CHARMS.map((c) => c.name).slice(0, 4).join(", ")} and eight
-          more — free on Mac and Windows, each with the meaning the app itself records. The rest of
+          Twelve cultural charms – {CHARMS.map((c) => c.name).slice(0, 4).join(", ")} and eight
+          more – free on Mac and Windows, each with the meaning the app itself records. The rest of
           the catalogue is on <Link href="/charms">the charms page</Link>.
         </InShort>
 

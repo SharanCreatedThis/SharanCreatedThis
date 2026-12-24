@@ -10,7 +10,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/download/windows";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Download Hangly for Windows — x64 and ARM64";
+const TITLE = "Download Hangly for Windows – x64 and ARM64";
 const DESCRIPTION =
   "Hangly for Windows 10 and 11, free: an x64 build for Intel and AMD, and a native ARM64 build for Snapdragon laptops. Which one you need, and what SmartScreen says.";
 
@@ -78,7 +78,7 @@ export default function DownloadWindowsPage() {
           <p className="eyebrow">WINDOWS {release?.version ?? "2.1.0"} · FREE</p>
           <h1>Hangly for Windows<span className="orange">.</span></h1>
           <p className="comparison-verdict">
-            Two builds, one of them native for Windows on ARM — which almost nothing in this category
+            Two builds, one of them native for Windows on ARM – which almost nothing in this category
             ships. Both free, and both still young.
           </p>
           <div className="hero-actions">
@@ -103,7 +103,7 @@ export default function DownloadWindowsPage() {
             `Version ${release?.version ?? "2.1.0"}, free`,
             "x64 for Intel and AMD on Windows 10+; ARM64 for Snapdragon on Windows 11",
             "The ARM64 build is native, not emulated",
-            "SmartScreen warns once — the build is not code-signed yet",
+            "SmartScreen warns once – the build is not code-signed yet",
             "Updates itself quietly through Velopack",
           ]}
         />
@@ -114,7 +114,7 @@ export default function DownloadWindowsPage() {
             Open Settings → System → About and read <em>System type</em>. An ARM-based processor
             takes the ARM64 build; everything else takes x64. This is worth checking rather than
             guessing, because a Windows-on-ARM machine reports <code>Win64; x64</code> in its user
-            agent — the browser is itself running under the x64 emulator — and reading that string
+            agent – the browser is itself running under the x64 emulator – and reading that string
             sends every ARM laptop to the wrong file.
           </p>
           <p>
@@ -123,13 +123,13 @@ export default function DownloadWindowsPage() {
           </p>
           <div className="guide-notes">
             <div>
-              <h3>{x64.name} — x64</h3>
+              <h3>{x64.name} – x64</h3>
               <p><strong>Needs:</strong> {x64.requirement} · {x64.detail}</p>
               <p>{x64.architecture}</p>
               <p><a className="button button-quiet" href={x64.href}>Download x64 <ArrowUpRight size={15} /></a></p>
             </div>
             <div>
-              <h3>{arm.name} — ARM64</h3>
+              <h3>{arm.name} – ARM64</h3>
               <p><strong>Needs:</strong> {arm.requirement} · {arm.detail}</p>
               <p>{arm.architecture}</p>
               <p><a className="button button-quiet" href={arm.href}>Download ARM64 <ArrowUpRight size={15} /></a></p>

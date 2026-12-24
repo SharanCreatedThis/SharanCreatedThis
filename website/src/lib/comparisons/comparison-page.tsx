@@ -95,7 +95,7 @@ export function ComparisonPage({ slug }: { slug: string }) {
           <p className="comparison-checked">
             Taken from{" "}
             <a href={c.url} rel="nofollow noopener noreferrer" target="_blank">their own site</a> on {c.checked}.
-            Products change — check theirs before deciding.
+            Products change – check theirs before deciding.
           </p>
         </Section>
 

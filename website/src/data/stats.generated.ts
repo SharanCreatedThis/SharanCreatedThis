@@ -440,4 +440,4 @@ export const RELEASE = {
   "windows": "2.3.2"
 };
 
-export const GENERATED_AT = "2026-12-02";
+export const GENERATED_AT = "2026-12-24";

@@ -22,18 +22,18 @@ import AdminShell from "../AdminShell";
 // MARK: - Formatting
 
 const nf = new Intl.NumberFormat("en-IN");
-const fmt = (n: number | null | undefined) => (n == null ? "—" : nf.format(n));
+const fmt = (n: number | null | undefined) => (n == null ? "–" : nf.format(n));
 const regionNames = typeof Intl !== "undefined" && "DisplayNames" in Intl ? new Intl.DisplayNames(["en"], { type: "region" }) : null;
 const countryName = (code: string | null) => {
-  if (!code) return "—";
+  if (!code) return "–";
   if (!/^[A-Z]{2}$/.test(code)) return code;
   try { return regionNames?.of(code) ?? code; } catch { return code; }
 };
-const platformName = (p: string | null) => (p === "macos" ? "macOS" : p === "windows" ? "Windows" : p ?? "—");
+const platformName = (p: string | null) => (p === "macos" ? "macOS" : p === "windows" ? "Windows" : p ?? "–");
 const exact = (ms: number | null) => (ms == null ? "" : new Date(ms).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "medium" }));
 /** "3 minutes ago", "2 days ago"; the exact moment is in the title. */
 function relative(ms: number | null, now: number): string {
-  if (ms == null) return "—";
+  if (ms == null) return "–";
   const s = Math.round((now - ms) / 1000);
   if (s < 0) return "just now";
   if (s < 60) return `${s} second${s === 1 ? "" : "s"} ago`;
@@ -371,22 +371,22 @@ function UsersBody() {
                 <tr key={r.id} className={`${loading ? "stale" : ""} ${openId === r.id ? "open" : ""}`} tabIndex={0}
                   onClick={() => navigate(query, { user: r.id })}
                   onKeyDown={(e) => { if (e.key === "Enter") navigate(query, { user: r.id }); }}>
-                  <td className="usr-name">{r.nickname || <span className="adm-muted">—</span>}</td>
+                  <td className="usr-name">{r.nickname || <span className="adm-muted">–</span>}</td>
                   <td><IdCell id={r.id} /></td>
                   <td>{platformName(r.platform)}</td>
-                  <td className="mono">{r.appVersion ?? "—"}</td>
-                  <td className="hide-md">{r.osVersion ?? "—"}</td>
-                  <td className="hide-md">{r.architecture ?? "—"}</td>
+                  <td className="mono">{r.appVersion ?? "–"}</td>
+                  <td className="hide-md">{r.osVersion ?? "–"}</td>
+                  <td className="hide-md">{r.architecture ?? "–"}</td>
                   <td>{countryName(r.country)}</td>
-                  <td className="hide-md">{r.region ?? "—"}</td>
-                  <td>{r.city ?? "—"}</td>
+                  <td className="hide-md">{r.region ?? "–"}</td>
+                  <td>{r.city ?? "–"}</td>
                   <td className="hide-sm" title={exact(r.firstSeen)}>{relative(r.firstSeen, now)}</td>
                   <td title={exact(r.lastSeen)}>{relative(r.lastSeen, now)}</td>
                   <td className="num">{fmt(r.activeDays)}</td>
                   <td className="num">{r.crashCount ? <span className="usr-crash">{fmt(r.crashCount)}</span> : "0"}</td>
                   <td>{r.installed ? <span className="usr-pill ok">Installed</span> : <span className="usr-pill off">Uninstalled</span>}</td>
-                  <td className="hide-md mono">{r.previousAppVersion ?? "—"}</td>
-                  <td className="hide-md mono">{r.firstAppVersion ?? "—"}</td>
+                  <td className="hide-md mono">{r.previousAppVersion ?? "–"}</td>
+                  <td className="hide-md mono">{r.firstAppVersion ?? "–"}</td>
                   <td className="num hide-md">{fmt(r.reinstallCount)}</td>
                 </tr>
               ))}
@@ -617,7 +617,7 @@ function Drawer({ id, now, onClose }: { id: string; now: number; onClose: () => 
     crashesFor(id).then((r) => setCrashes(r.crashes)).catch((err) => { setCrashes(null); setCrashError(err instanceof AdminError ? err.message : "Could not load crash reports."); });
   };
 
-  const time = (ms: number | null) => (ms == null ? "—" : <span title={exact(ms)}>{exact(ms)} <span className="adm-muted">· {relative(ms, now)}</span></span>);
+  const time = (ms: number | null) => (ms == null ? "–" : <span title={exact(ms)}>{exact(ms)} <span className="adm-muted">· {relative(ms, now)}</span></span>);
   return (
     <>
       <div className="usr-scrim" onClick={onClose} aria-hidden />
@@ -635,14 +635,14 @@ function Drawer({ id, now, onClose }: { id: string; now: number; onClose: () => 
         {user && (
           <div className="usr-drawer-body">
             <Section title="Identity" rows={[
-              ["Nickname", user.nickname || "—"], ["Installation ID", <span key="id" className="mono">{user.id}</span>],
+              ["Nickname", user.nickname || "–"], ["Installation ID", <span key="id" className="mono">{user.id}</span>],
               ["Platform", platformName(user.platform)], ["Architecture", user.architecture ?? "unknown"],
-              ["OS", [user.osName, user.osVersion].filter(Boolean).join(" ") || "—"],
+              ["OS", [user.osName, user.osVersion].filter(Boolean).join(" ") || "–"],
             ]} />
             <Section title="Versions" rows={[
-              ["Current version", user.appVersion ?? "—"],
+              ["Current version", user.appVersion ?? "–"],
               ...(user.reportedVersion && user.reportedVersion !== user.appVersion ? [["Last synced version", user.reportedVersion] as [string, React.ReactNode]] : []),
-              ["Previous version", user.previousAppVersion ?? "—"], ["First version", user.firstAppVersion ?? "—"],
+              ["Previous version", user.previousAppVersion ?? "–"], ["First version", user.firstAppVersion ?? "–"],
               ["Version changed", time(user.appVersionChangedAt)],
             ]} />
             <Section title="Activity" rows={[
@@ -650,7 +650,7 @@ function Drawer({ id, now, onClose }: { id: string; now: number; onClose: () => 
               ["Active days", fmt(user.activeDays)], ["Retention days", fmt(user.retentionDays)],
             ]} />
             <Section title="Geography" rows={[
-              ["Country", countryName(user.country)], ["State / region", user.region ?? "—"], ["City", user.city ?? "—"],
+              ["Country", countryName(user.country)], ["State / region", user.region ?? "–"], ["City", user.city ?? "–"],
             ]} />
             <Section title="Reliability" rows={[
               ["Fatal crashes", fmt(user.crashCount)], ["Non-fatal reports", fmt(user.nonFatalCount)], ["Last crash", time(user.lastCrashAt)],
@@ -685,8 +685,8 @@ function Drawer({ id, now, onClose }: { id: string; now: number; onClose: () => 
               {crashError && <p className="adm-status">{crashError}</p>}
             </div>
             <Section title="Record" rows={[
-              ["Source", user.source === "posthog" ? "Imported from PostHog" : user.source === "app" ? "Registered by the app" : (user.source ?? "—")],
-              ["First seen from", user.firstSeenSource ?? "—"], ["Claimed by an app", user.claimed ? "Yes" : "Not yet"],
+              ["Source", user.source === "posthog" ? "Imported from PostHog" : user.source === "app" ? "Registered by the app" : (user.source ?? "–")],
+              ["First seen from", user.firstSeenSource ?? "–"], ["Claimed by an app", user.claimed ? "Yes" : "Not yet"],
               ["Created", time(user.createdAt)], ["Updated", time(user.updatedAt)],
             ]} />
           </div>

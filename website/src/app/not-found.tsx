@@ -30,7 +30,7 @@ export default function NotFound() {
           <span className="muted">lost.</span>
         </h1>
         <p style={{ maxWidth: "46ch" }}>
-          That page has moved, or it never existed. No harm done — here is
+          That page has moved, or it never existed. No harm done – here is
           everything that definitely does.
         </p>
         <nav aria-label="Site sections" style={{ display: "flex", flexWrap: "wrap", gap: "18px", marginTop: "34px" }}>

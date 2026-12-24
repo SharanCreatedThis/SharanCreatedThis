@@ -44,7 +44,7 @@ export default function ComparePage() {
           <p className="eyebrow">HONEST COMPARISONS</p>
           <h1>How Hangly compares<span className="orange">.</span></h1>
           <p className="comparison-verdict">
-            Eight comparisons against the apps people actually weigh Hangly against. Each one names
+            {COMPARISONS.length} apps compared with Hangly. Each one names
             where the other product wins, because a comparison that does not is an advertisement.
           </p>
         </header>
@@ -55,7 +55,7 @@ export default function ComparePage() {
               <li key={c.slug}>
                 <Link href={`/compare/${c.slug}`}>
                   <strong>Hangly vs {c.name} <ArrowUpRight size={15} /></strong>
-                  <span>{c.verdict.split(". ")[0]}.</span>
+                  <span>{c.verdict.split(". ")[0].replace(/\.$/, "")}.</span>
                 </Link>
               </li>
             ))}

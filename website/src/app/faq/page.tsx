@@ -22,7 +22,7 @@ import { RELEASE } from "@/data/stats.generated";
 
 const TITLE = "Hangly FAQ: Desktop Charms for Mac and Windows";
 const DESCRIPTION =
-  "Fifty answers about Hangly — what it is, what it costs, which platforms it runs on, and how it compares with desktop pets. Free for macOS and Windows.";
+  "Fifty answers about Hangly – what it is, what it costs, which platforms it runs on, and how it compares with desktop pets. Free for macOS and Windows.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -87,7 +87,7 @@ export default function FaqPage() {
           <p className="eyebrow">{ALL_FAQS.length} QUESTIONS, ANSWERED</p>
           <h1>Hangly, explained<span className="orange">.</span></h1>
           <p className="faq-page-lead">
-            Everything worth asking about Hangly — a free desktop charm app for macOS and Windows.
+            Everything worth asking about Hangly – a free desktop charm app for macOS and Windows.
             If something is missing, ask on <a href="https://www.instagram.com/sharan.created.this/" rel="noopener noreferrer" target="_blank">Instagram</a>.
           </p>
           <div className="hero-actions">

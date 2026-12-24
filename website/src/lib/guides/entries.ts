@@ -164,7 +164,7 @@ export const BOOK_MY_LUCK: GuideEntry = {
 export const DESKTOP_GOOSE: GuideEntry = {
   name: "Desktop Goose",
   url: "https://samperson.itch.io/desktop-goose",
-  what: "A desktop pet that actively interferes with your work — tracking mud across the screen, dragging notes into view and stealing the cursor.",
+  what: "A desktop pet that actively interferes with your work – tracking mud across the screen, dragging notes into view and stealing the cursor.",
   bestFor: "People who want to be interrupted, as a joke",
   platforms: "Windows and macOS",
   price: "Pay what you want",
@@ -208,7 +208,7 @@ export const MICROJOYZ: GuideEntry = {
   bestFor: "The most feature-rich desktop pet on Mac",
   platforms: "macOS",
   price: "$9.99, with a 3-day free trial",
-  note: "Considerably more than decoration — reminders, social features, games.",
+  note: "Considerably more than decoration – reminders, social features, games.",
 };
 
 export const CAT_FIDGET: GuideEntry = {
@@ -317,7 +317,7 @@ export const PETPALBAR: GuideEntry = {
 export const PETS_THERAPY: GuideEntry = {
   name: "Pets Therapy",
   url: "https://pets-therapy.com",
-  what: "Pets roam freely across the screen — apes, dinosaurs, cats, dogs, a chef — and you can feed them, hand them toys and watch them talk to each other. Over a hundred pets, with custom pets supported.",
+  what: "Pets roam freely across the screen – apes, dinosaurs, cats, dogs, a chef – and you can feed them, hand them toys and watch them talk to each other. Over a hundred pets, with custom pets supported.",
   bestFor: "The largest pet library, and the only one that genuinely runs on all three desktop platforms",
   platforms: "macOS (Apple Silicon native), Windows 10 and 11, Linux",
   price: "Free on the Mac App Store, with a supporters tier",
@@ -382,7 +382,7 @@ export const BARTENDER: GuideEntry = {
   what: "Menu bar management with rules and triggers rather than only hiding: items can appear on a condition, hide on a schedule, or be summoned by hotkey and search.",
   bestFor: "Menu bar rules and automation, not just hide-and-reveal",
   platforms: "Bartender 7 requires macOS 27; Bartender 6 covers earlier systems",
-  price: "One-time purchase, a Pro subscription, or a lifetime tier — prices load dynamically and are not quoted here",
+  price: "One-time purchase, a Pro subscription, or a lifetime tier – prices load dynamically and are not quoted here",
   note: "A four-week unlimited trial. The version split matters: if you are not on macOS 27 you are buying Bartender 6.",
 };
 

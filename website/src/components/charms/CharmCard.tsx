@@ -15,7 +15,7 @@ export function CharmCard({ charm, showCategory = false }: { charm: Charm; showC
       {art ? (
         <img src={art} alt={`${charm.name} charm`} loading="lazy" decoding="async" width={110} height={150} />
       ) : (
-        <div className="charm-card-placeholder" role="img" aria-label={`${charm.name} — artwork not yet published`}>
+        <div className="charm-card-placeholder" role="img" aria-label={`${charm.name} – artwork not yet published`}>
           <span aria-hidden="true">{charm.name.slice(0, 1)}</span>
         </div>
       )}

@@ -14,7 +14,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/charms";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Every Hangly Charm — The Complete Catalogue";
+const TITLE = "Every Hangly Charm – The Complete Catalogue";
 const DESCRIPTION =
   "Every charm Hangly ships, what each one is and where it comes from: protection and luck charms, spiritual symbols, and Marvel, DC, Pokémon and more. Free.";
 

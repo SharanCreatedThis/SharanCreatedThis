@@ -83,7 +83,7 @@ const HANGLY_PRIVACY =
 
 /** Shared, so every page answers the menu-bar question the same way. */
 const MENU_BAR_ANSWER =
-  "Hangly runs from the macOS menu bar and the Windows system tray, but it is not a menu bar customisation tool — it hangs a charm below the menu bar rather than changing the bar itself. For rearranging or hiding menu bar items, a dedicated utility such as Bartender or Ice is the right category. Hangly sits alongside those rather than replacing them.";
+  "Hangly runs from the macOS menu bar and the Windows system tray, but it is not a menu bar customisation tool – it hangs a charm below the menu bar rather than changing the bar itself. For rearranging or hiding menu bar items, a dedicated utility such as Bartender or Ice is the right category. Hangly sits alongside those rather than replacing them.";
 
 export const COMPARISONS: Comparison[] = [
   {
@@ -115,7 +115,7 @@ export const COMPARISONS: Comparison[] = [
     whatIsIt:
       "Lucky Dangle is a desktop charm app for Mac and Windows by Karthik Mahadevan. Its own description: choose a lucky charm and hang it from the top of your screen, where it sways while you work, stays out of every click, and drops in when you call it. About a dozen charms from traditions around the world each have a small ritual, and you can hang your own photo or any emoji instead. It costs $7.77 (₹777) once, covering both platforms.",
     howHanglyDiffers:
-      "Hangly occupies the same shelf for free and with far more in it: 161 charms across 21 named collections — protection charms, spiritual symbols, Marvel, DC, Pokémon, BTS and more — plus any image of your own, nine rope styles, adjustable charm size, up to three charms on one rope, and a native Windows ARM64 build.",
+      "Hangly occupies the same shelf for free and with far more in it: 161 charms across 21 named collections – protection charms, spiritual symbols, Marvel, DC, Pokémon, BTS and more – plus any image of your own, nine rope styles, adjustable charm size, up to three charms on one rope, and a native Windows ARM64 build.",
     rows: [
       { feature: "Price", hangly: "Free, no paid tier", rival: "$7.77 (₹777) once; $11.11 Extra Lucky" },
       { feature: "macOS", hangly: "14+, Apple Silicon & Intel", rival: "14+" },
@@ -216,11 +216,11 @@ export const COMPARISONS: Comparison[] = [
       "Both are free desktop charm apps for Mac and Windows. Screen Dangle leans toward a studio; Hangly toward 21 curated collections plus your own photos.",
     h1: "Hangly vs Screen Dangle",
     verdict:
-      "Both free, both Mac and Windows. The difference is philosophy: Screen Dangle presents itself as a studio for building a charm, Hangly as a library you choose from — with your own images as an option rather than the starting point.",
+      "Both free, both Mac and Windows. The difference is philosophy: Screen Dangle presents itself as a studio for building a charm, Hangly as a library you choose from – with your own images as an option rather than the starting point.",
     whatIsIt:
       "Screen Dangle, from OD2, describes itself as a free lucky screen charm and desktop talisman studio for Mac and Windows: hang a lucky screen dangle and interactive desktop charm from the top of your screen, with customisation.",
     howHanglyDiffers:
-      "Screen Dangle starts from a blank charm you configure. Hangly starts from 21 finished collections you pick out of, and adds your own images when you want something that is not there. Screen Dangle also has a far larger published content surface — over 1,400 indexed URLs against Hangly's handful — which makes it easier to find today.",
+      "Screen Dangle starts from a blank charm you configure. Hangly starts from 21 finished collections you pick out of, and adds your own images when you want something that is not there. Screen Dangle also has a far larger published content surface – over 1,400 indexed URLs against Hangly's handful – which makes it easier to find today.",
     rows: [
       { feature: "Price", hangly: "Free, no paid tier", rival: "Free (their site: 100% free)" },
       { feature: "macOS", hangly: "14+, Apple Silicon & Intel", rival: "Yes" },
@@ -240,7 +240,7 @@ export const COMPARISONS: Comparison[] = [
       "Hangly: macOS 14+ on Apple Silicon and Intel, Windows 10+ on x64 and Windows 11 on native ARM64. Screen Dangle: Mac and Windows per their site.",
     rivalWins: [
       "A deeper customisation studio, if building the charm is the appeal",
-      "A far larger content surface — over 1,400 indexed pages, so it is easier to find",
+      "A far larger content surface – over 1,400 indexed pages, so it is easier to find",
       "Established longer, with more material published about it",
     ],
     hanglyWins: [
@@ -263,7 +263,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "Which has more customisation?",
         answer:
-          "Screen Dangle, if customisation means configuring one charm in depth. Hangly, if it means variety of finished charms — 21 collections, 161 designs, nine rope styles — plus your own images.",
+          "Screen Dangle, if customisation means configuring one charm in depth. Hangly, if it means variety of finished charms – 21 collections, 161 designs, nine rope styles – plus your own images.",
       },
       {
         question: "Which is best for desktop charms specifically?",
@@ -412,11 +412,11 @@ export const COMPARISONS: Comparison[] = [
       "Charmly hangs a good-luck charm on a cord with physics on Mac: 45 charms, emoji, dark-mode cord. Hangly adds Windows, 161 charms and your own images.",
     h1: "Hangly vs Charmly",
     verdict:
-      "Near-identical in concept — a charm on a cord with real pendulum physics that stays out of your clicks. Hangly's difference is reach: Windows including native ARM64, 21 collections, and your own images as charms.",
+      "Near-identical in concept – a charm on a cord with real pendulum physics that stays out of your clicks. Hangly's difference is reach: Windows including native ARM64, 21 collections, and your own images as charms.",
     whatIsIt:
       "Charmly, distributed through Glaze, hangs a good-luck charm from the top of your screen and leaves it there. It sways on its cord with real pendulum physics, notices when you point at it, and switches the Mac between light and dark when you pull the cord. It has 45 charms across 10 packs, eight hand-drawn world charms and seasonal packs that surface on their own, and any emoji can be a charm.",
     howHanglyDiffers:
-      "The core idea is the same, down to the pendulum physics. Hangly adds platform reach — Windows 10+ on x64 and Windows 11 on native ARM64 — plus 21 named collections, custom charms from your own images, nine rope styles and adjustable sizing.",
+      "The core idea is the same, down to the pendulum physics. Hangly adds platform reach – Windows 10+ on x64 and Windows 11 on native ARM64 – plus 21 named collections, custom charms from your own images, nine rope styles and adjustable sizing.",
     rows: [
       { feature: "macOS", hangly: "14+, Apple Silicon & Intel", rival: "Yes" },
       { feature: "Windows", hangly: "10+ x64; 11 on native ARM64", rival: "No" },
@@ -476,7 +476,7 @@ export const COMPARISONS: Comparison[] = [
       },
       {
         q: "Is there a free Charmly alternative?",
-        a: "Hangly is free with no paid tier and covers the same idea — a charm on a cord with pendulum physics that ignores clicks.",
+        a: "Hangly is free with no paid tier and covers the same idea – a charm on a cord with pendulum physics that ignores clicks.",
       },
     ],
     checked: CHECKED_3,
@@ -523,14 +523,14 @@ export const COMPARISONS: Comparison[] = [
     performance:
       "A browser extension animating characters over page content competes with the page's own rendering, and several shimejis at once is measurably heavier than one. Hangly draws one charm outside the browser entirely and idles when it is still.",
     customisation:
-      "Shimeji wins on breadth of characters — a large community library built over many years. Hangly wins on finished, curated sets and on hanging any single image without preparing a sprite sheet.",
+      "Shimeji wins on breadth of characters – a large community library built over many years. Hangly wins on finished, curated sets and on hanging any single image without preparing a sprite sheet.",
     privacy:
       "A browser extension necessarily has access to the pages it runs on; check the permissions any Shimeji extension requests. " + HANGLY_PRIVACY,
     platforms:
       "Hangly: macOS 14+ and Windows 10+ including ARM64, natively. Shimeji: wherever the browser extension runs, plus legacy desktop builds.",
     rivalWins: [
       "A vast community library of characters",
-      "Animated behaviour — climbing, falling, dragging windows",
+      "Animated behaviour – climbing, falling, dragging windows",
       "Runs in the browser with nothing to install",
     ],
     hanglyWins: [
@@ -553,7 +553,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "Which has more customisation?",
         answer:
-          "Shimeji, for sheer number of characters — a community library built over many years. Hangly is simpler to customise: one image becomes a charm with no sprite sheet to prepare.",
+          "Shimeji, for sheer number of characters – a community library built over many years. Hangly is simpler to customise: one image becomes a charm with no sprite sheet to prepare.",
       },
       {
         question: "Which is best for desktop charms specifically?",
@@ -569,7 +569,7 @@ export const COMPARISONS: Comparison[] = [
       },
       {
         q: "Can I use my own image in Hangly like a Shimeji?",
-        a: "Yes, and more simply — Shimeji characters need a sprite sheet of poses, while a Hangly charm is a single image.",
+        a: "Yes, and more simply – Shimeji characters need a sprite sheet of poses, while a Hangly charm is a single image.",
       },
       {
         q: "Is there a Shimeji for macOS that is not a browser extension?",
@@ -581,7 +581,7 @@ export const COMPARISONS: Comparison[] = [
   {
     slug: "desktop-goose",
     quickAnswer:
-      "Desktop Goose interferes with your work on purpose \u2014 mud on the screen, stolen cursor, notes dragged into view. Hangly cannot interfere at all: it is click-through and never takes focus. They appeal to the same instinct for company on screen and behave in opposite ways. Choose by whether you want to be interrupted.",
+      "Desktop Goose interferes with your work on purpose – mud on the screen, stolen cursor, notes dragged into view. Hangly cannot interfere at all: it is click-through and never takes focus. They appeal to the same instinct for company on screen and behave in opposite ways. Choose by whether you want to be interrupted.",
     takeaways: [
       "Desktop Goose is deliberately disruptive; that is the joke",
       "Hangly is click-through and never takes focus",
@@ -600,14 +600,14 @@ export const COMPARISONS: Comparison[] = [
     url: "https://samperson.itch.io/desktop-goose",
     title: "Hangly vs Desktop Goose: Calm or Chaos",
     description:
-      "Desktop Goose interrupts your work on purpose. Hangly never can — it cannot be clicked and never takes focus. Same instinct, opposite behaviour.",
+      "Desktop Goose interrupts your work on purpose. Hangly never can – it cannot be clicked and never takes focus. Same instinct, opposite behaviour.",
     h1: "Hangly vs Desktop Goose",
     verdict:
       "These are opposites that appeal to the same instinct. Desktop Goose drags mud across your screen and steals your cursor, deliberately. Hangly hangs one charm that cannot interrupt anything. Choose by whether you want to be interfered with.",
     whatIsIt:
       "Desktop Goose, by Sam Chiet, is a desktop pet that actively interferes with your work: it tracks mud across the screen, drags notes into view, steals the cursor and generally misbehaves. The interference is the joke.",
     howHanglyDiffers:
-      "Completely, in behaviour. Hangly is click-through by design — anything you click reaches the window underneath — and never takes focus or moves your cursor. Desktop Goose exists to interrupt; Hangly is built so it cannot.",
+      "Completely, in behaviour. Hangly is click-through by design – anything you click reaches the window underneath – and never takes focus or moves your cursor. Desktop Goose exists to interrupt; Hangly is built so it cannot.",
     rows: [
       { feature: "Interrupts your work", hangly: "Never", rival: "Constantly, by design" },
       { feature: "Safe during a meeting or demo", hangly: "Yes", rival: "No" },
@@ -650,7 +650,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "Which has more customisation?",
         answer:
-          "Hangly, by design — 161 charms, 21 collections, nine ropes, adjustable size and any image. Desktop Goose has community mods, but the concept remains one goose.",
+          "Hangly, by design – 161 charms, 21 collections, nine ropes, adjustable size and any image. Desktop Goose has community mods, but the concept remains one goose.",
       },
       {
         question: "Which is best for desktop charms specifically?",
@@ -666,7 +666,7 @@ export const COMPARISONS: Comparison[] = [
       },
       {
         q: "Is there a calmer Desktop Goose?",
-        a: "Hangly is about as calm as this category gets — a charm that hangs and sways and cannot be clicked. For something animate but less destructive, desktop pets such as MicroJoyz or Cat Fidget sit between the two.",
+        a: "Hangly is about as calm as this category gets – a charm that hangs and sways and cannot be clicked. For something animate but less destructive, desktop pets such as MicroJoyz or Cat Fidget sit between the two.",
       },
       {
         q: "Is there a Desktop Goose that does not interrupt work?",
@@ -691,20 +691,20 @@ export const COMPARISONS: Comparison[] = [
     bestFor: [
       { who: "Someone watching CPU load", why: "RunCat is a monitor; Hangly reports nothing." },
       { who: "Someone on Windows", why: "RunCat is Mac only." },
-      { who: "Someone who wants both", why: "They do not conflict \u2014 different slots, different jobs." },
+      { who: "Someone who wants both", why: "They do not conflict – different slots, different jobs." },
     ],
     name: "RunCat",
     url: "https://kyome.io/runcat",
     title: "Hangly vs RunCat: Decoration or Monitoring",
     description:
-      "RunCat animates a menu bar icon at the speed of your CPU. Hangly hangs a decorative charm from your screen. Different jobs — running both is common.",
+      "RunCat animates a menu bar icon at the speed of your CPU. Hangly hangs a decorative charm from your screen. Different jobs – running both is common.",
     h1: "Hangly vs RunCat",
     verdict:
       "Not really competitors. RunCat is a system monitor in a cat costume: the animation speed reports your CPU load. Hangly is decoration with no monitoring function. Running both is sensible and common.",
     whatIsIt:
       "RunCat, by Takuto Nakamura, is a macOS menu bar application that animates a running character whose speed reflects CPU usage, with variants reporting memory, network and other system metrics.",
     howHanglyDiffers:
-      "Purpose. RunCat tells you something — how hard your machine is working — through the speed of an animation. Hangly tells you nothing and is not trying to; it is an ornament. They occupy different slots and do not conflict.",
+      "Purpose. RunCat tells you something – how hard your machine is working – through the speed of an animation. Hangly tells you nothing and is not trying to; it is an ornament. They occupy different slots and do not conflict.",
     rows: [
       { feature: "Purpose", hangly: "Decoration", rival: "System monitoring" },
       { feature: "Reports CPU load", hangly: "No", rival: "Yes" },
@@ -722,7 +722,7 @@ export const COMPARISONS: Comparison[] = [
     platforms:
       "Hangly: macOS 14+ and Windows 10+ including ARM64. RunCat: macOS.",
     rivalWins: [
-      "Tells you something useful — CPU, memory and network at a glance",
+      "Tells you something useful – CPU, memory and network at a glance",
       "A minimal footprint entirely inside the menu bar",
       "A long-established Mac utility with a large following",
     ],
@@ -754,13 +754,13 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "Which is best for menu bar customisation?",
         answer:
-          "RunCat, within its own definition — it replaces a menu bar icon with a live animation. Neither app rearranges or hides menu bar items; for that, a utility such as Bartender or Ice is the right category.",
+          "RunCat, within its own definition – it replaces a menu bar icon with a live animation. Neither app rearranges or hides menu bar items; for that, a utility such as Bartender or Ice is the right category.",
       },
     ],
     faqs: [
       {
         q: "Is Hangly a RunCat alternative?",
-        a: "Not a replacement — they do different jobs. RunCat shows system load through animation speed; Hangly is purely decorative. If you want both, run both.",
+        a: "Not a replacement – they do different jobs. RunCat shows system load through animation speed; Hangly is purely decorative. If you want both, run both.",
       },
       {
         q: "Is there a RunCat for Windows?",
@@ -794,11 +794,11 @@ export const COMPARISONS: Comparison[] = [
       "Dockling turns a photo into a pixel pet with Pomodoro timers and streaks for $2.99. Hangly hangs a charm and adds nothing to your workflow, deliberately.",
     h1: "Hangly vs Dockling",
     verdict:
-      "Dockling is a productivity companion that happens to be charming — Pomodoro, streaks, quick notes, $2.99 once. Hangly is decoration that deliberately adds nothing to your workflow. Choose by whether you want your ornament to also prompt you.",
+      "Dockling is a productivity companion that happens to be charming – Pomodoro, streaks, quick notes, $2.99 once. Hangly is decoration that deliberately adds nothing to your workflow. Choose by whether you want your ornament to also prompt you.",
     whatIsIt:
       "Dockling generates a personal pixel pet from any photo and lives in your dock, menu bar or notch, with Pomodoro timers, streaks and quick notes. Its own site lists $2.99 once, with no subscription.",
     howHanglyDiffers:
-      "Dockling adds function: timers, streaks and notes attached to a character. Hangly adds none of that on purpose — it hangs a charm and stays out of the way. Hangly is also free and covers Windows; Dockling is a paid Mac app.",
+      "Dockling adds function: timers, streaks and notes attached to a character. Hangly adds none of that on purpose – it hangs a charm and stays out of the way. Hangly is also free and covers Windows; Dockling is a paid Mac app.",
     rows: [
       { feature: "Price", hangly: "Free", rival: "$2.99 once" },
       { feature: "Platforms", hangly: "macOS 14+, Windows 10+", rival: "macOS" },
@@ -840,7 +840,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "Which has more customisation?",
         answer:
-          "Hangly ships more ready-made variety — 21 collections, 161 charms, nine ropes, size control — and accepts your own images too. Dockling's model is a pet generated from one photo.",
+          "Hangly ships more ready-made variety – 21 collections, 161 charms, nine ropes, size control – and accepts your own images too. Dockling's model is a pet generated from one photo.",
       },
       {
         question: "Which is best for desktop charms specifically?",

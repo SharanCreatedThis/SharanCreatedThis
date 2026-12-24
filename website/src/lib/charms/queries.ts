@@ -36,7 +36,10 @@ export const LICENSED_CATEGORIES = new Set([
   "onePiece", "harryPotter", "ben10", "attackOnTitan", "naruto", "gameOfThrones", "airJordan", "pokemon",
 ]);
 
-export const CHARMS: Charm[] = SHIPPED_CHARMS as Charm[];
+export const CHARMS: Charm[] = (SHIPPED_CHARMS as Charm[]).map((charm) => ({
+  ...charm,
+  description: charm.description.replaceAll("\u2014", "–"),
+}));
 
 export const getCharm = (id: string) => CHARMS.find((c) => c.id === id);
 export const isLicensed = (c: Charm) => LICENSED_CATEGORIES.has(c.category);
@@ -72,7 +75,7 @@ export function groupByCategory(charms: Charm[] = CHARMS): CharmGroup[] {
 
 /* ── filtering ────────────────────────────────────────────────────────────
    Applied on the client over a list already rendered into the HTML. Filters
-   narrow what is shown; they never fetch, and they never change the URL — a
+   narrow what is shown; they never fetch, and they never change the URL – a
    facet combination is a view, not a page. */
 
 export type CharmSearchEntry = { id: string; haystack: string };

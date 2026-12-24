@@ -277,7 +277,7 @@ export function Journey() {
             </div>
             <h3>{j.title}</h3>
             <p>{j.text}</p>
-            {i === 4 && (
+            {i === journey.length - 1 && (
               <span className="current-tag">THE CURRENT CHAPTER</span>
             )}
           </article>
@@ -367,7 +367,7 @@ export function Work({ filterable = false }: { filterable?: boolean }) {
             >
               <div className="project-cover">
                 {p.image ? (
-                  <img src={p.image} alt={`${p.title} — ${p.type}`} loading="lazy" decoding="async" />
+                  <img src={p.image} alt={`${p.title} – ${p.type}`} loading="lazy" decoding="async" />
                 ) : (
                   <>
                     <div className="cover-geometry" />
@@ -440,13 +440,13 @@ export function Work({ filterable = false }: { filterable?: boolean }) {
               <img
                 className="dialog-image"
                 src={selected.image}
-                alt={`${selected.title} — ${selected.type}`}
+                alt={`${selected.title} – ${selected.type}`}
                 decoding="async"
               />
             )}
             {!selected.url && (
               <p className="muted">
-                The full project and film are being prepared for this portfolio.
+                Contact me to discuss my role in this project.
               </p>
             )}
             {selected.url ? (

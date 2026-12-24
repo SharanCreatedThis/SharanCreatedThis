@@ -7,8 +7,8 @@
 
 /* PRODUCTS */
 
-    Hangly — digital charms that swing on your desktop (macOS, Windows)
-    Vision — face recognition, reimagined for Mac (macOS)
+    Hangly – digital charms that swing on your desktop (macOS, Windows)
+    Vision – face recognition, reimagined for Mac (macOS)
 
 /* THANKS */
 

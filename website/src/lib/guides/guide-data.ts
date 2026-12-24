@@ -54,7 +54,7 @@ export const GUIDES: Guide[] = [
         heading: "What is a desktop charm app?",
         body: [
           "A desktop charm app hangs a small ornament from the top edge of your screen, on a cord, where it sways with simulated physics. It is closer to a charm on a rear-view mirror or a talisman above a doorway than to anything software usually offers.",
-          "The category is distinct from desktop pets, and the difference matters when choosing. A desktop pet — Desktop Goose, Shimeji, a Dockling — moves around your screen, reacts to your cursor and in some cases interrupts you on purpose. A charm stays where you put it. The appeal is ambient rather than interactive: something that makes the machine feel like yours without ever asking for attention.",
+          "The category is distinct from desktop pets, and the difference matters when choosing. A desktop pet – Desktop Goose, Shimeji, a Dockling – moves around your screen, reacts to your cursor and in some cases interrupts you on purpose. A charm stays where you put it. The appeal is ambient rather than interactive: something that makes the machine feel like yours without ever asking for attention.",
           "Every app in this guide is click-through, meaning the charm sits above your windows visually but passes clicks to whatever is underneath. That is the property that makes a charm usable during actual work, and it is worth confirming before installing anything in this category.",
         ],
       },
@@ -135,17 +135,17 @@ export const GUIDES: Guide[] = [
       "Decide which of the three jobs you actually want and the choice makes itself. Bartender or Ice to tidy, RunCat to monitor, Cat Fidget or Hangly to decorate. Running one of each together is normal and none of them fight.",
     title: "Best Menu Bar Customisation Apps for Mac (2026)",
     description:
-      "What the macOS menu bar can be made to do — organising, monitoring and decorating. RunCat, Cat Fidget, Hangly and where each genuinely fits.",
+      "What the macOS menu bar can be made to do – organising, monitoring and decorating. RunCat, Cat Fidget, Hangly and where each genuinely fits.",
     h1: "Best Menu Bar Customisation Apps for Mac",
     summary:
-      "Menu bar customisation covers three different jobs, and most guides confuse them. Organising the bar — hiding and rearranging items — is Bartender or Ice. Monitoring through it is RunCat, which animates a character at the speed of your CPU. Decorating around it is Cat Fidget, which puts a pet in the bar, or Hangly, which hangs a charm below it. Deciding which job you actually want eliminates most of the category.",
+      "Menu bar customisation covers three different jobs, and most guides confuse them. Organising the bar – hiding and rearranging items – is Bartender or Ice. Monitoring through it is RunCat, which animates a character at the speed of your CPU. Decorating around it is Cat Fidget, which puts a pet in the bar, or Hangly, which hangs a charm below it. Deciding which job you actually want eliminates most of the category.",
     sections: [
       {
         heading: "Three different jobs, often confused",
         body: [
           "The macOS menu bar is a narrow strip with a lot of competing demands on it, and the apps aimed at it do fundamentally different things.",
           "Organising means taking control of what appears: hiding items you never use, grouping them, reordering them, or reclaiming the space the notch takes on a modern MacBook. This is the category most people mean when they say menu bar customisation, and the well-known tools are Bartender and the free Ice.",
-          "Monitoring means putting live information in the bar — CPU, memory, network, battery health. RunCat is the best-known example, and its trick is that the information is carried by the animation speed rather than a number.",
+          "Monitoring means putting live information in the bar – CPU, memory, network, battery health. RunCat is the best-known example, and its trick is that the information is carried by the animation speed rather than a number.",
           "Decorating means making the strip pleasant rather than useful. Cat Fidget puts a cat in the bar itself. Hangly hangs a charm below it, on the screen rather than in the bar.",
         ],
       },
@@ -170,7 +170,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "The short answer",
         body: [
-          "If the menu bar is cluttered, use Ice — it is free and does the job Bartender charges for. That is a different category from everything else here and this guide does not cover it in depth.",
+          "If the menu bar is cluttered, use Ice – it is free and does the job Bartender charges for. That is a different category from everything else here and this guide does not cover it in depth.",
           "If you want the bar to tell you something, RunCat. If you want the bar or the strip below it to be pleasant, Cat Fidget for a pet in the bar itself, Hangly for a charm hanging below it. These stack: running an organiser, a monitor and a decoration together is normal, because they occupy different space and solve different problems.",
         ],
       },
@@ -182,7 +182,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: "Is Hangly a menu bar customisation app?",
-        a: "Only loosely. Hangly runs from the menu bar but does not modify it — no hiding, reordering or information display. It hangs a charm from the top edge of the screen below the bar. For actual menu bar organisation, use Ice or Bartender alongside it.",
+        a: "Only loosely. Hangly runs from the menu bar but does not modify it – no hiding, reordering or information display. It hangs a charm from the top edge of the screen below the bar. For actual menu bar organisation, use Ice or Bartender alongside it.",
       },
       {
         q: "Can I use a menu bar organiser and a decoration app together?",
@@ -278,16 +278,16 @@ export const GUIDES: Guide[] = [
       "Screen Dangle is a studio and Hangly is a library, which is the whole difference. If configuring a charm stopped being fun, Hangly gives you 21 finished collections and still takes your own images. Both are free.",
     title: "Screen Dangle Alternatives (2026)",
     description:
-      "Alternatives to Screen Dangle — Hangly, Lucky Dangle, Charmly, Screen Charms and Drishti Dangle. Free options with ready-made charm collections.",
+      "Alternatives to Screen Dangle – Hangly, Lucky Dangle, Charmly, Screen Charms and Drishti Dangle. Free options with ready-made charm collections.",
     h1: "Screen Dangle Alternatives",
     summary:
-      "Screen Dangle is a free charm studio for Mac and Windows built around configuring your own charm. If you would rather pick from finished designs, Hangly is the closest alternative — free, 161 charms across 21 named collections, and still able to hang your own images. Drishti Dangle at ₹99 for Indian designs and wind chimes; Screen Charms or Charmly for a minimal Mac-only app.",
+      "Screen Dangle is a free charm studio for Mac and Windows built around configuring your own charm. If you would rather pick from finished designs, Hangly is the closest alternative – free, 161 charms across 21 named collections, and still able to hang your own images. Drishti Dangle at ₹99 for Indian designs and wind chimes; Screen Charms or Charmly for a minimal Mac-only app.",
     sections: [
       {
         heading: "What Screen Dangle does",
         body: [
           "Screen Dangle, from OD2, describes itself as a free lucky screen charm and desktop talisman studio for Mac and Windows. The framing is deliberate: it is oriented around building a charm to your specification rather than presenting a catalogue.",
-          "It also has by far the largest published content surface in this category — over 1,400 indexed pages — which is why it tends to appear first in searches.",
+          "It also has by far the largest published content surface in this category – over 1,400 indexed pages – which is why it tends to appear first in searches.",
         ],
       },
       {
@@ -315,7 +315,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: "Is there a Screen Dangle alternative with ready-made charms?",
-        a: "Hangly ships 21 named collections — protection charms, Spirituality, Marvel, DC, BTS and others — so you can hang something in a few seconds rather than configuring it.",
+        a: "Hangly ships 21 named collections – protection charms, Spirituality, Marvel, DC, BTS and others – so you can hang something in a few seconds rather than configuring it.",
       },
       {
         q: "Are there free Screen Dangle alternatives?",
@@ -342,10 +342,10 @@ export const GUIDES: Guide[] = [
       "Charmly does one thing well and that is a real virtue. Move if you need Windows, a larger collection, or your own photo on a cord; stay if the simplicity is what you liked about it.",
     title: "Charmly Alternatives (2026)",
     description:
-      "Alternatives to Charmly for Mac and Windows — Hangly, Screen Dangle, Screen Charms, Lucky Dangle and Drishti Dangle. Free options and Windows support.",
+      "Alternatives to Charmly for Mac and Windows – Hangly, Screen Dangle, Screen Charms, Lucky Dangle and Drishti Dangle. Free options and Windows support.",
     h1: "Charmly Alternatives",
     summary:
-      "Charmly hangs a good-luck charm on a cord with pendulum physics, on Mac. The main reasons to look elsewhere are wanting Windows support or a larger charm collection. Hangly covers both — free, 161 charms, Windows including native ARM64, and custom charms from your own images. Screen Charms is the closest free Mac-only equivalent.",
+      "Charmly hangs a good-luck charm on a cord with pendulum physics, on Mac. The main reasons to look elsewhere are wanting Windows support or a larger charm collection. Hangly covers both – free, 161 charms, Windows including native ARM64, and custom charms from your own images. Screen Charms is the closest free Mac-only equivalent.",
     sections: [
       {
         heading: "What Charmly does",
@@ -356,7 +356,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Why people look elsewhere",
         body: [
-          "Windows is the most common reason. Charmly is presented as a Mac app, and anyone running both platforms — or moving to a Windows machine — needs something else.",
+          "Windows is the most common reason. Charmly is presented as a Mac app, and anyone running both platforms – or moving to a Windows machine – needs something else.",
           "Charm variety is the second. A focused app ships a focused set, and if the charm you want is not in it, no amount of polish helps.",
           "Distribution is a third and smaller one: Charmly comes through Glaze rather than as a direct download, which some people prefer and others do not.",
         ],

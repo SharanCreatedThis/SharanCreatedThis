@@ -15,7 +15,7 @@ const URL_ = absoluteUrl("/contact");
 const FAQS = [
   {
     q: "What kind of work does Sharan take on?",
-    a: "Films and documentaries, photography, creative direction, brand campaigns and editorial work, alongside designing and building desktop software. The two halves are not separate practices — the same eye for pacing and detail goes into a cut and into an interface.",
+    a: "AI tools and experiments, video production, photography and desktop apps. Sharan is open to Creative Technologist roles in Dubai.",
   },
   {
     q: "What should I include when reporting a Hangly bug?",
@@ -86,11 +86,10 @@ export default function Contact() {
         <div className="contact-layout">
           <div>
             <p>
-              A story to tell? A product to build?
-              <br />
-              An idea you can’t stop thinking about?
+              I’m planning to move to Dubai and looking for Creative Technologist roles
+              in AI, film and product design.
             </p>
-            <p>Tell me about it.</p>
+            <p>Tell me about the team and what you’re building.</p>
             <a className="button button-red" href={`mailto:${profile.email}`}>
               Start a conversation <ArrowUpRight size={18} />
             </a>
@@ -122,44 +121,27 @@ export default function Contact() {
 
       <Prose id="about-sharan" heading="About Sharan">
         <p>
-          Sharan is a creative technologist based in India, working across two disciplines that
-          most people keep apart: making films and photographs, and designing and building
-          software. The portfolio side covers short films, documentary, photography, creative
-          direction, brand campaigns, CSR work and editorial series. The software side is two
-          desktop apps, Hangly and Vision, both written for macOS and both free.
-        </p>
-        <p>
-          The through line is attention to how something feels rather than only what it does. A
-          cut that lands and an interface that feels right are the same problem approached from
-          different ends — timing, restraint, and a willingness to spend a disproportionate amount
-          of effort on a detail nobody will consciously notice.
-        </p>
-        <p>
-          That is also why the apps look the way they do. Hangly exists because a screen you stare
-          at for nine hours is better with something small and pleasant on it, and for no other
-          reason. There is no business model behind it.
+          I’m Sharan, a creative technologist and AI creator based in India. I’ve produced documentary
+          and brand films across 20+ states. I also built Hangly for macOS and Windows and
+          developed Vision, a Mac face recognition project based on Glance.
         </p>
       </Prose>
 
       <Prose id="what-i-build" heading="What I build">
         <p>
-          The work divides into two practices that feed each other, and it is worth being specific
-          about both so you know whether a conversation is worth starting.
+          For a role, please include the location, the brief and the first project you would need me to take on.
         </p>
         <p>
           <strong>Film and photography.</strong> Short films including <em>Lapse</em>, a Malayalam
           short, and trailer work. Documentary. Photography, with a selected portfolio published
           on Behance. Creative direction and brand campaign work, editorial series, and CSR films.
           The categories are listed on the portfolio with the published work linked where it
-          exists — some of it is unreleased and is named without a link rather than hidden.
+          exists – some of it is unreleased and is named without a link rather than hidden.
         </p>
         <p>
           <strong>Desktop software.</strong> Native Mac and Windows applications, designed and
           built end to end: the idea, the interface, the code, the artwork, the site and the
-          release pipeline. Both shipping products update themselves — Hangly through Sparkle on
-          macOS and Velopack on Windows, Vision through Sparkle — which is a small detail that
-          takes a surprising amount of infrastructure and is the difference between a hobby
-          project and something people can rely on.
+          release pipeline. I manage Hangly updates through Sparkle on macOS and Velopack on Windows.
         </p>
       </Prose>
 
@@ -167,14 +149,14 @@ export default function Contact() {
         <p>
           Hangly hangs a decorative charm from the top of your screen on a cord, where it sways
           with real pendulum physics. It is click-through everywhere but the charm itself, and it
-          never takes keyboard focus — which means it is safe during a meeting, a demo or a screen
+          never takes keyboard focus – which means it is safe during a meeting, a demo or a screen
           share, unlike a desktop pet that roams.
         </p>
         <p>
           It ships {HANGLY_COPY.exactWithCategories}, takes any image of your own as a
           charm, offers several cord styles and adjustable sizing, and supports multiple charms
           and multi-monitor placement. It is free on macOS 14 or newer and Windows 10 or newer,
-          including a native Windows ARM64 build — which almost nothing else in its category
+          including a native Windows ARM64 build – which almost nothing else in its category
           offers. Both builds are at {RELEASE.macOS.version} and are released together; the Windows build is not
           code-signed yet.
         </p>
@@ -184,7 +166,7 @@ export default function Contact() {
             { label: "Download Hangly", href: "/download", note: "Mac, Windows x64 and ARM64" },
             { label: "How to install it", href: "/install" },
             { label: "Frequently asked questions", href: "/faq" },
-            { label: "How it compares", href: "/compare", note: "eight honest comparisons" },
+            { label: "How it compares", href: "/compare" },
           ]}
         />
       </Prose>
@@ -219,7 +201,7 @@ export default function Contact() {
           <li>
             <strong>A commission.</strong> A film, a documentary, a campaign, a shoot, or a
             product build with a defined scope. Email with what it is, roughly when, and roughly
-            what it is worth to you — the last part saves everyone a round trip.
+            what it is worth to you – the last part saves everyone a round trip.
           </li>
           <li>
             <strong>A collaboration.</strong> An idea that needs a second person rather than a

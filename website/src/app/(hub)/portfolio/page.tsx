@@ -4,6 +4,7 @@ import { PortfolioJsonLd } from "@/components/JsonLd";
 import { Prose, ProseLinks } from "@/components/hub/Prose";
 import { profile, projects } from "@/data/portfolio";
 import { ID, breadcrumb, serialise } from "@/lib/schema/entities";
+import { HANGLY_STATS } from "@/lib/stats/hangly";
 import { absoluteUrl } from "@/lib/seo";
 
 export const metadata = pageMetadata("portfolio");
@@ -63,34 +64,23 @@ export default function Portfolio() {
           <span className="muted">In every frame.</span>
         </h1>
         <p>
-          Films, collaborations, and stories from a multidisciplinary creative
-          practice.
+          I shoot and edit films, build desktop apps and experiment with on-device AI.
+          Start with Stone Portraits, Hangly and Vision.
         </p>
         <Work filterable />
       </div>
 
-      <Prose id="the-practice" heading="One practice, two halves">
-        <p>
-          This portfolio covers work that usually sits in two separate careers. One half is
-          camera work — short films, documentary, photography, creative direction, brand
-          campaigns, editorial series and CSR films. The other half is desktop software: two
-          native applications for macOS and Windows, designed and built end to end.
-        </p>
-        <p>
-          Keeping them together is not a presentation choice. The same instincts run through
-          both. A film is an argument about what to leave out; so is an interface. Pacing decides
-          whether a cut works and whether an app feels fast. And the willingness to spend a
-          disproportionate amount of time on something nobody will consciously notice — the exact
-          weight of a pendulum swing, the exact length of a beat before a cut — is the only thing
-          that separates work that is competent from work that is felt.
-        </p>
-        <p>
-          {published.length} of the {projects.length} pieces listed here are published and linked.
-          The remaining {unreleased.length} are named without a link because they are unreleased
-          or were made under an arrangement that does not permit publishing. They are listed
-          rather than hidden, because a portfolio that only shows what is convenient is not a
-          portfolio.
-        </p>
+      <Prose id="the-practice" heading="Three places to start">
+        <p>On a film, I listen for the right moment to cut. In Hangly, I watch how a charm
+          settles after a nudge. In Vision, I’m interested in the moment a person knows
+          the camera has recognised them.</p>
+        <ProseLinks links={[
+          { label: "Vision · On-device face recognition", href: "/products/vision/docs" },
+          { label: "Hangly · Desktop app for macOS and Windows", href: "/products/hangly" },
+          { label: "Stone Portraits · Shot and edited in Chennai", href: "https://www.linkedin.com/feed/update/urn:li:activity:7372579304813056000/" },
+        ]} />
+        <p>{published.length} of these {projects.length} projects have public links.
+          The other {unreleased.length} are listed for context.</p>
       </Prose>
 
       <Prose id="film" heading="Film and videography">
@@ -101,21 +91,16 @@ export default function Portfolio() {
           direction for film.
         </p>
         <p>
-          The work spans the roles that usually get divided between several people on a larger
-          production — direction, cinematography, edit and colour — which is what an independent
-          practice looks like in reality. That breadth is the reason the software exists at all:
-          someone used to owning a whole piece end to end finds it natural to own an application
-          the same way.
+          At StoneX Global, I took films from the first location visit to the final colour grade.
+          For <em>Stone Portraits</em>, I directed across six cities. In Chennai, I shot and
+          edited the film at Cholamandal Artists’ Village, pairing interviews with details
+          of the artists’ work.
         </p>
       </Prose>
 
       <Prose id="photography" heading="Photography">
         <p>
-          The photography portfolio is published on Behance as a selected gallery rather than an
-          archive. Portrait work is the centre of it. Photography also feeds directly into the
-          product work — every screenshot, social card and piece of artwork on this site was made
-          rather than licensed, which is why the site looks like one thing rather than a template
-          with stock imagery in it.
+          My photography work centres on portraits. I’ve put together a selection on Behance.
         </p>
         <ProseLinks
           links={[
@@ -128,43 +113,28 @@ export default function Portfolio() {
 
       <Prose id="creative-direction" heading="Creative direction and brand work">
         <p>
-          Brand campaign and creative direction work includes a <em>Wallpaper*</em> collaboration
-          and <em>Design District</em>. <em>Mastery S2</em> is an editorial series. The common
-          requirement across this category is holding a consistent point of view across a set of
-          pieces made at different times under different constraints, which is a different skill
-          from making one good thing.
+          I led production for <em>Mastery Season 2</em> across Delhi, Mumbai, Bengaluru
+          and Ahmedabad. My editorial work includes a <em>Wallpaper*</em> collaboration.
+          The Celebrating Mastery card above links to my film featuring Kathak performer Rashmi Uppal.
         </p>
       </Prose>
 
       <Prose id="product-development" heading="Product and app development">
         <p>
-          Two desktop applications ship from this practice, both free, both self-updating, and
-          both built without a team.
+          I designed and built Hangly for macOS and Windows. It has reached {HANGLY_STATS.installCount} installs.
+          The first design problem was getting the movement right. The next was making
+          sure the charm could sit over a window without getting in the way of a click.
         </p>
         <p>
-          <strong>Hangly</strong> hangs a decorative charm from the top of the screen on a cord
-          with real pendulum physics. The hard parts were not the ones anyone sees: making the
-          charm click-through so it can never intercept a click or take keyboard focus, shipping
-          a native Windows ARM64 build when a Windows-on-ARM machine reports itself as x64,
-          getting the artwork from a 89 MB compiled catalogue down to a 33 MB download by shipping
-          the vectors the app actually draws from, and building a release pipeline where the
-          website, the download button and the in-app updater can never disagree about what the
-          current version is.
-        </p>
-        <p>
-          <strong>Vision</strong> is face recognition for the Mac with a native notch experience,
-          running entirely on the local machine. The design constraint there was privacy as
-          architecture rather than as policy: if no face data is ever transmitted, there is no
-          promise to break.
-        </p>
-        <p>
-          Both are free. Neither has a paid tier, a trial or an account. That is a choice about
-          what these are for rather than a pricing strategy waiting to be revised.
+          <strong>Vision</strong> is my experiment with on-device face recognition for Mac,
+          adapted from Glance. Apple Vision detects the face and a Core ML model produces
+          a representation for local matching. The guide documents what works and which
+          features are still experimental.
         </p>
         <ProseLinks
           links={[
             { label: "Hangly", href: "/products/hangly", note: "macOS and Windows, free" },
-            { label: "Vision", href: "/products/vision", note: "macOS, free" },
+            { label: "Vision", href: "/products/vision", note: "macOS, on-device AI" },
             { label: "Both products", href: "/products" },
             { label: "Download", href: "/download" },
             { label: "Release history", href: "/changelog" },
@@ -173,44 +143,30 @@ export default function Portfolio() {
         />
       </Prose>
 
-      <Prose id="case-studies" heading="Two things worth reading as case studies">
+      <Prose id="case-studies" heading="Behind the releases">
         <p>
-          Most of the work above is best judged by watching it. Two pieces of the software work
-          are better read about, because what makes them interesting is invisible in a screenshot.
+          <strong>Choosing the right Windows build.</strong> A browser on a Windows ARM laptop
+          can report x64. I use browser hints to suggest a download and keep both builds
+          visible so people can pick the version that fits their machine.
         </p>
         <p>
-          <strong>Shipping for Windows on ARM.</strong> Almost nothing in Hangly&apos;s category
-          publishes a native ARM64 build, and the reason is a trap rather than laziness: a
-          Windows-on-ARM laptop reports <code>Win64; x64</code> in its user agent, because the
-          browser itself is running under emulation. Detect the platform by reading the user agent
-          and every ARM machine is sent the wrong download, silently, forever. The fix is client
-          hints — asking the browser for the actual architecture — with x64 as the fallback,
-          because an x64 build runs on ARM under emulation and no amount of emulation runs it the
-          other way. The download page explains the whole decision.
-        </p>
-        <p>
-          <strong>A changelog that cannot lie.</strong> The release notes on this site are not
-          written by hand. They are generated at build time from the same Sparkle feeds the
-          applications read to update themselves, which means a release that is not in a feed
-          cannot appear on the page, and a release on the page is one the updater will offer.
-          Retyping release notes into a website is how a changelog ends up quietly disagreeing
-          with what users are actually being given.
+          <strong>Keeping release notes in sync.</strong> The website builds its changelog
+          from the update feeds. One release entry supplies both the app and its website.
         </p>
         <ProseLinks
           links={[
             { label: "The Windows download decision", href: "/download/windows" },
             { label: "The generated changelog", href: "/changelog" },
-            { label: "How Hangly compares with eight competitors", href: "/compare" },
+            { label: "Compare Hangly with other desktop apps", href: "/compare" },
           ]}
         />
       </Prose>
 
       <Prose id="work-together" heading="Working together">
         <p>
-          Commissions, collaborations and product builds are all open. Email is the reliable
-          route, and the contact page sets out the four kinds of conversation that tend to be
-          productive along with what to include so the first reply is useful rather than a
-          question.
+          If your team needs a creative technologist
+          who can build AI tools and take a film from brief to final cut, I’d like to hear
+          what you’re making.
         </p>
         <ProseLinks
           links={[

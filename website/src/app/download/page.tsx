@@ -10,7 +10,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/download";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Download Hangly — Free for Mac and Windows";
+const TITLE = "Download Hangly – Free for Mac and Windows";
 const DESCRIPTION =
   "Every build of Hangly in one place: macOS 14+, Windows 10+ on x64, and a native Windows ARM64 build. Free, with what each one needs and what it does on first launch.";
 
@@ -84,7 +84,7 @@ export default function DownloadPage() {
             `The current Windows build is ${windows?.version ?? "2.1.0"}`,
             "The Mac build is signed and notarised, so it opens without a Gatekeeper warning",
             "Windows is not code-signed yet, so SmartScreen will ask once",
-            "Both update themselves after installation — Sparkle on Mac, Velopack on Windows",
+            "Both update themselves after installation – Sparkle on Mac, Velopack on Windows",
           ]}
         />
 
@@ -125,7 +125,7 @@ export default function DownloadPage() {
             Windows-on-ARM machine reports itself as <code>Win64; x64</code> because the browser
             itself is usually running under emulation. Open Settings → System → About and read{" "}
             <em>System type</em>: if it says ARM-based processor, take the ARM64 build. Anything
-            else — Intel, AMD, an older laptop — takes x64. If you take the wrong one, the x64 build
+            else – Intel, AMD, an older laptop – takes x64. If you take the wrong one, the x64 build
             still runs on ARM under emulation; the ARM64 build will not run anywhere else.
           </p>
         </section>

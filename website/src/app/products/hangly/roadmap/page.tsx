@@ -10,7 +10,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/products/hangly/roadmap";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Hangly Roadmap — What Ships Next";
+const TITLE = "Hangly Roadmap – What Ships Next";
 const DESCRIPTION =
   "The public roadmap for Hangly: what shipped in 2.0 and 2.1, the six collections still unfinished, signing the Windows build, and what is never planned.";
 
@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: "Can I request a charm or a collection?",
-    a: "Yes, and requests genuinely influence the order. Email is the route. A specific request — a named character, a cultural symbol, a team — is far more actionable than a category.",
+    a: "Yes, and requests genuinely influence the order. Email is the route. A specific request – a named character, a cultural symbol, a team – is far more actionable than a category.",
   },
   {
     q: "Will Hangly ever cost money?",
@@ -161,7 +161,7 @@ export default function RoadmapPage() {
             `macOS is at ${RELEASE.macOS.version}; Windows is at ${RELEASE.windows}, released alongside it`,
             "Next up: a code-signing certificate to silence SmartScreen on Windows",
             "The newest charms still show the app's preview on this site, until drawn versions replace them",
-            "No dates are published — items ship when ready and the changelog records when",
+            "No dates are published – items ship when ready and the changelog records when",
             "No paid tier, no accounts and no roaming characters, ever",
           ]}
         />
@@ -190,7 +190,7 @@ export default function RoadmapPage() {
             Some things are fixed because software already installed on other people&apos;s
             machines depends on them. The Sparkle update feeds for both apps, and the stable
             download URLs, are compiled into copies of the app already running. Moving either
-            would break updates for everyone who installed before the move — so they stay, whatever
+            would break updates for everyone who installed before the move – so they stay, whatever
             else changes around them.
           </p>
           <p>

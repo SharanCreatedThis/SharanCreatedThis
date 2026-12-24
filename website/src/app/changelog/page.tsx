@@ -9,7 +9,7 @@ import { SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const PATH = "/changelog";
 const URL_ = absoluteUrl(PATH);
-const TITLE = "Changelog — Hangly and Vision Releases";
+const TITLE = "Changelog – Hangly and Vision Releases";
 const DESCRIPTION =
   "Every release of Hangly and Vision, with what changed in each. Generated from the same update feeds the apps read, so the page and the updater cannot disagree.";
 
@@ -70,7 +70,7 @@ export default function ChangelogPage() {
           <p className="eyebrow">{RELEASES.length} RELEASES{newest ? ` · NEWEST ${readable(newest)}` : ""}</p>
           <h1>What changed<span className="orange">.</span></h1>
           <p className="comparison-verdict">
-            Every release of both apps, taken from the update feeds rather than retyped — which is
+            Every release of both apps, taken from the update feeds rather than retyped – which is
             how a changelog ends up disagreeing with what the updater shows.
           </p>
         </header>
@@ -105,7 +105,7 @@ export default function ChangelogPage() {
         <InShort>
           Hangly on macOS is the mature build and moves in proper releases; the Windows build is
           still in the 0.9 range and moves faster and rougher. Vision is a smaller app with a
-          smaller history. Nothing on this page is written by hand — it is the update feeds,
+          smaller history. Nothing on this page is written by hand – it is the update feeds,
           rendered.
         </InShort>
 

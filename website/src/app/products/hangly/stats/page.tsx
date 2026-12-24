@@ -14,7 +14,7 @@ const PATH = "/products/hangly/stats";
 const URL_ = absoluteUrl(PATH);
 const TITLE = "Hangly Statistics & Technical Specifications";
 const DESCRIPTION =
-  "Every published figure for Hangly: charms, categories, platform support and technical specifications — counted from the shipped application, not written by hand.";
+  "Every published figure for Hangly: charms, categories, platform support and technical specifications – counted from the shipped application, not written by hand.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "Can these figures be cited?",
-    a: "Yes. Everything here is generated from the repository at build time — the collections component, the artwork directory and the Sparkle feed — and the page records the date it was generated. If a figure is wrong, the underlying data is wrong.",
+    a: "Yes. Everything here is generated from the repository at build time – the collections component, the artwork directory and the Sparkle feed – and the page records the date it was generated. If a figure is wrong, the underlying data is wrong.",
   },
 ];
 
@@ -161,7 +161,7 @@ export default function StatsPage() {
           <h2 id="counting">Where this number comes from</h2>
           <p>
             <strong>{HANGLY_STATS.charmCount} charms</strong> is read from{" "}
-            <code>CharmLibrary.json</code> inside the shipped application — the catalogue the
+            <code>CharmLibrary.json</code> inside the shipped application – the catalogue the
             running app loads. It cannot disagree with what you have installed, because it is the
             same file.
           </p>
@@ -214,14 +214,14 @@ export default function StatsPage() {
             The charm is a damped pendulum. It hangs from a fixed anchor at the top of the screen
             and swings under gravity, losing energy to damping on each pass until it comes to rest.
             It responds to being dragged and flicked, and the cord is simulated rather than drawn
-            as a static line — which is why several cord styles behave differently under the same
+            as a static line – which is why several cord styles behave differently under the same
             push.
           </p>
           <p>
             Two properties follow from that and matter more than the simulation itself. It settles:
             once at rest the animation stops, so an idle charm costs nothing. And it is
             click-through and never takes keyboard focus, so it is structurally incapable of
-            intercepting a click or interrupting a screen share — a constraint the whole design is
+            intercepting a click or interrupting a screen share – a constraint the whole design is
             built around rather than a setting.
           </p>
         </section>
@@ -244,7 +244,7 @@ export default function StatsPage() {
               ["Custom charms", "Any single image"],
               ["Price", "Free, no account, no paid tier"],
               ["macOS code signing", "Developer ID signed and notarised"],
-              ["Windows code signing", "Not signed yet — SmartScreen warns once"],
+              ["Windows code signing", "Not signed yet – SmartScreen warns once"],
               ["macOS updater", "Sparkle"],
               ["Windows updater", "Velopack"],
               ["Artwork format", "SVG vectors, drawn at runtime"],

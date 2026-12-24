@@ -9,7 +9,7 @@ import {
   HANGLY_APP, ID, VISION_APP, breadcrumb, faqNode, serialise, softwareNode,
 } from "@/lib/schema/entities";
 import { absoluteUrl } from "@/lib/seo";
-import { HANGLY_COPY } from "@/lib/stats/hangly";
+import { HANGLY_COPY, HANGLY_STATS } from "@/lib/stats/hangly";
 
 export const metadata = pageMetadata("products");
 
@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: "Do the apps send anything over the internet?",
-    a: "Vision does all face recognition on your own machine and uploads nothing. Hangly's privacy page lists exactly what leaves your desktop — three things, two of which are optional and can be switched off.",
+    a: "Vision does all face recognition on your own machine and keeps the face data local. Hangly's privacy page lists exactly what leaves your desktop – three things, two of which are optional and can be switched off.",
   },
   {
     q: "How do the apps update themselves?",
@@ -38,7 +38,7 @@ const FAQS = [
   },
   {
     q: "Which one should I install first?",
-    a: "They solve unrelated problems, so the question is which problem you have. Hangly makes the desktop more pleasant; Vision changes how you unlock the machine. Most people who want both simply install both — they do not interact.",
+    a: "They solve unrelated problems, so the question is which problem you have. Hangly makes the desktop more pleasant; Vision changes how you unlock the machine. Most people who want both simply install both – they do not interact.",
   },
   {
     q: "Can I use my own image as a Hangly charm?",
@@ -46,7 +46,7 @@ const FAQS = [
   },
   {
     q: "Where can I see what changed in each release?",
-    a: "The changelog lists every release of both apps, and it is generated from the same update feeds the apps themselves read — so the page and the updater cannot disagree about what shipped.",
+    a: "The changelog lists every release of both apps, and it is generated from the same update feeds the apps themselves read – so the page and the updater cannot disagree about what shipped.",
   },
 ];
 
@@ -93,21 +93,18 @@ export default function Products() {
           <span className="muted">shipped.</span>
         </h1>
         <p>
-          Thoughtful little experiences. Built to become part of your everyday.
+          I built Hangly for Mac and Windows and adapted Glance into Vision, an experiment in on-device AI for Mac.
         </p>
         <ProductShowcase full />
       </div>
 
-      <Prose id="overview" heading="Two apps, two unrelated problems">
-        <p>
-          There are two products here and they have nothing to do with each other, which is
-          deliberate. Both came from wanting something that did not exist rather than from looking
-          for a gap in a market, and both are free because neither was built to be a business.
-        </p>
+      <Prose id="overview" heading="Motion and recognition">
+        <p>I started Hangly with the movement of a hanging charm. With Vision, I wanted
+          to explore how a Mac could recognise a face and show what it was doing.</p>
         <p>
           <strong>Hangly</strong> hangs a decorative charm from the top of your screen on a cord,
           swaying with real pendulum physics. It is click-through everywhere but the charm itself,
-          and it never takes keyboard focus — the whole design constraint is that it must be
+          and it never takes keyboard focus – the whole design constraint is that it must be
           incapable of interrupting you. {HANGLY_COPY.exactWithCategories} ship with
           it, any image of your own becomes a charm, and it runs on macOS 14 or newer and Windows
           10 or newer including a native ARM64 build.
@@ -119,15 +116,14 @@ export default function Products() {
           needs macOS 15 or newer and is at version 1.1.
         </p>
         <p>
-          Neither app is a component of the other, they share no code you would notice, and
-          running both together is entirely normal. They appear on one page because the same
-          person made them.
+          I designed Hangly around a playful interaction and Vision around a familiar
+          one. For the technical details and limitations of Vision, start with its setup guide.
         </p>
       </Prose>
 
       <Prose id="compare-products" heading="Hangly and Vision, compared">
         <p>
-          The most useful comparison here is not feature against feature — they do not compete —
+          The most useful comparison here is not feature against feature – they do not compete –
           but requirement against requirement, so you can see at a glance whether your machine
           runs each one.
         </p>
@@ -137,12 +133,12 @@ export default function Products() {
           rows={[
             ["What it does", "Hangs a decorative charm on a cord at the top of the screen", "Recognises your face to unlock the Mac"],
             ["Platforms", "macOS 14+, Windows 10+ (x64 and ARM64)", "macOS 15+"],
-            ["Current version", "2.1 on macOS and Windows", "1.1"],
+            ["Current version", `${HANGLY_STATS.macVersion} on macOS, ${HANGLY_STATS.windowsVersion} on Windows`, "1.1"],
             ["Price", "Free", "Free"],
             ["Account required", "No", "No"],
-            ["Sends data anywhere", "See the privacy page — three things, two optional", "No face data leaves the machine"],
+            ["Sends data anywhere", "See the privacy page – three things, two optional", "No face data leaves the machine"],
             ["Updates through", "Sparkle on macOS, Velopack on Windows", "Sparkle"],
-            ["Maturity", "Released on both platforms; Windows not yet code-signed", "Stable, small in scope"],
+            ["Maturity", "Released on both platforms; Windows not yet code-signed", "Face recognition with experimental protection features"],
             ["Uses the camera", "No", "Yes, locally"],
           ]}
         />
@@ -152,7 +148,7 @@ export default function Products() {
         <p>
           <strong>Hangly suits you if</strong> you spend the day looking at a screen and would
           like something on it that is pleasant and asks nothing of you. It is the right pick over
-          a desktop pet specifically when you cannot afford interruptions — if you present, teach,
+          a desktop pet specifically when you cannot afford interruptions – if you present, teach,
           demo or screen-share, a roaming character will eventually walk across your slides and a
           charm structurally cannot. It also suits anyone who wants a particular cultural or lucky
           charm, or their own photograph, hanging on a cord.
@@ -170,7 +166,7 @@ export default function Products() {
         </p>
         <p>
           <strong>Vision is the wrong pick if</strong> you are on macOS 14 or earlier, since it
-          requires macOS 15, or if you need enterprise identity management — it is a personal
+          requires macOS 15, or if you need enterprise identity management – it is a personal
           convenience, not an authentication product for an organisation.
         </p>
       </Prose>
@@ -181,7 +177,7 @@ export default function Products() {
           drag into Applications and it is signed and notarised, so it opens without a Gatekeeper
           warning. On Windows, check Settings then System then About for your processor type
           first, because a Windows-on-ARM machine reports itself as x64 and taking the wrong build
-          costs you the native performance — and expect one SmartScreen warning, because the
+          costs you the native performance – and expect one SmartScreen warning, because the
           Windows build is not code-signed yet.
         </p>
         <ProseLinks
@@ -202,13 +198,13 @@ export default function Products() {
       <Prose id="products-more" heading="Deciding between Hangly and something else">
         <p>
           The comparison pages on this site put Hangly against the apps people actually weigh it
-          against, and each one names where the other product wins — a comparison that concludes
+          against, and each one names where the other product wins – a comparison that concludes
           &ldquo;ours&rdquo; every time is an advertisement, and both readers and answer engines
           discount it.
         </p>
         <ProseLinks
           links={[
-            { label: "Every comparison", href: "/compare", note: "eight competitors" },
+            { label: "Every comparison", href: "/compare" },
             { label: "Category guides", href: "/guides", note: "charms, pets and Mac customization" },
             { label: "Best desktop pets for Mac", href: "/guides/best-desktop-pets-for-mac" },
             { label: "Hangly FAQ", href: "/faq", note: "fifty answers" },

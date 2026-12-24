@@ -42,7 +42,7 @@ export const CLAIMS: Claim[] = [
     lastChecked: OWN,
     confidence: "high",
     note:
-      "RESOLVED. The previous claim of 80+ was unsupported and has been replaced everywhere. The real figure is 75 charms whose artwork ships complete in both renderings — plain and connected — with perfect parity between the two directories. 55 are named in the 11 collections on the product page; the remaining 20 are the seasonal and lucky set the app surfaces on its own, which is why counting the collections alone understated the library by a quarter. Every surface now derives from CHARM_TOTAL rather than restating a number.",
+      "RESOLVED. The previous claim of 80+ was unsupported and has been replaced everywhere. The real figure is 75 charms whose artwork ships complete in both renderings – plain and connected – with perfect parity between the two directories. 55 are named in the 11 collections on the product page; the remaining 20 are the seasonal and lucky set the app surfaces on its own, which is why counting the collections alone understated the library by a quarter. Every surface now derives from CHARM_TOTAL rather than restating a number.",
   },
   {
     surface: "/products/hangly/stats",
@@ -212,7 +212,7 @@ export const CLAIMS: Claim[] = [
     claim: "Cat Fidget is published at highroadsoftware.com, not tryfidget.com",
     source: "https://tryfidget.com/ (confirmed to be an unrelated recruitment platform)",
     verified: true, lastChecked: LIVE, confidence: "high",
-    note: "The negative half is verified: tryfidget.com is definitively not Cat Fidget. The positive half — that highroadsoftware.com is the correct home — carries over from the 2026-09-24 pass and was not re-fetched.",
+    note: "The negative half is verified: tryfidget.com is definitively not Cat Fidget. The positive half – that highroadsoftware.com is the correct home – carries over from the 2026-09-24 pass and was not re-fetched.",
   },
   {
     surface: "/guides/best-desktop-pets-for-mac",
@@ -252,7 +252,7 @@ export const CLAIMS: Claim[] = [
   /* ── Carried over from the 2026-09-24 pass, not re-verified ──────────── */
   {
     surface: "/compare/*, /guides/best-desktop-charm-apps-for-mac",
-    claim: "Competitor charm apps: Lucky Dangle, Screen Dangle, DangleJoy, Charmly, Screen Charms, Drishti Dangle (₹99), Book My Luck — platforms, prices and feature claims",
+    claim: "Competitor charm apps: Lucky Dangle, Screen Dangle, DangleJoy, Charmly, Screen Charms, Drishti Dangle (₹99), Book My Luck – platforms, prices and feature claims",
     source: "Each product's own site",
     verified: true, lastChecked: PRIOR, confidence: "medium",
     note: "Read on 2026-09-24 and not re-fetched in this pass. Every comparison page states its own check date on the page, which is the mitigation. Re-verify before any of these are cited as current.",
@@ -262,7 +262,7 @@ export const CLAIMS: Claim[] = [
     claim: "Screen Dangle has 1,427 indexed URLs, Shimeji 6,899, Cat Fidget 673",
     source: "A site: query crawl on 2026-09-24",
     verified: true, lastChecked: PRIOR, confidence: "low",
-    note: "Index counts from a site: query are approximate by nature and move constantly. These appear only in a source comment explaining why the guides exist — they are not published on any page. Keep it that way.",
+    note: "Index counts from a site: query are approximate by nature and move constantly. These appear only in a source comment explaining why the guides exist – they are not published on any page. Keep it that way.",
   },
   {
     surface: "/guides, /compare",
@@ -279,6 +279,6 @@ export const CLAIMS: Claim[] = [
     source: "Vision-1.1.dmg Info.plist SUFeedURL",
     verified: false, lastChecked: OWN, confidence: "none",
     note:
-      "INCORRECT. The SUFeedURL compiled into Vision 1.1 points at www, not the apex. This was found and corrected in docs/cloudflare-migration.md and docs/apex-to-www-plan.md in an earlier pass, but ROADMAP.md was missed and still says apex. It is documentation only — no shipping behaviour depends on it — but it is the kind of error that causes a wrong decision later about an apex-to-www redirect.",
+      "INCORRECT. The SUFeedURL compiled into Vision 1.1 points at www, not the apex. This was found and corrected in docs/cloudflare-migration.md and docs/apex-to-www-plan.md in an earlier pass, but ROADMAP.md was missed and still says apex. It is documentation only – no shipping behaviour depends on it – but it is the kind of error that causes a wrong decision later about an apex-to-www redirect.",
   },
 ];

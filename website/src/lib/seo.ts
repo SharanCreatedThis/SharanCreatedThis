@@ -28,10 +28,10 @@ export const SITE_URL = "https://www.sharancreatedthis.in";
 
 export const SITE_NAME = "Sharan Created This";
 
-export const DEFAULT_TITLE = "Sharan Created This | Creative Technologist";
+export const DEFAULT_TITLE = "Sharan M | Creative Technologist & AI Creator";
 
 export const DEFAULT_DESCRIPTION =
-  "Creative Technologist, filmmaker, photographer, designer and software builder creating films, products and digital experiences.";
+  "Sharan M builds AI tools and desktop apps and produces films. Explore Vision, Hangly and Stone Portraits.";
 
 /**
  * Keywords are ignored by Google and have been since 2009, and are kept only
@@ -160,9 +160,9 @@ export const PAGES: Record<PageKey, PageSeo> = {
   },
   portfolio: {
     path: "/portfolio",
-    title: "Selected Work · Films, Photography & Creative Direction",
+    title: "Selected Work · AI, Apps & Films by Sharan M",
     description:
-      "Short films, documentaries, brand campaigns and photography by Sharan — a filmmaker and director of photography working across India.",
+      "Explore Sharan’s work in computer vision, desktop app development and filmmaking through Vision, Hangly and Stone Portraits.",
     image: "/og/portfolio.png",
     changeFrequency: "monthly",
     priority: 0.9,
@@ -198,7 +198,7 @@ export const PAGES: Record<PageKey, PageSeo> = {
     path: "/products/vision",
     title: "Vision · Face Recognition, Reimagined For Mac",
     description:
-      "Unlock your Mac by looking at it. Local face recognition with a native notch experience — nothing leaves your machine. Free for macOS.",
+      "Explore Vision, a Mac face recognition project adapted from Glance. See how on-device matching works and review its experimental features.",
     image: "/og/vision.png",
     changeFrequency: "weekly",
     priority: 0.9,
@@ -216,7 +216,7 @@ export const PAGES: Record<PageKey, PageSeo> = {
     path: "/about",
     title: "The Story · About Sharan",
     description:
-      "A filmmaker, photographer and designer who builds software. How a camera and a code editor ended up on the same desk, and what came of it.",
+      "From documentary shoots across India to on-device AI experiments. Meet Sharan M, a creative technologist and AI creator planning a move to Dubai.",
     image: "/og/about.png",
     changeFrequency: "yearly",
     priority: 0.7,
@@ -225,7 +225,7 @@ export const PAGES: Record<PageKey, PageSeo> = {
     path: "/contact",
     title: "Let's Talk · Work With Sharan",
     description:
-      "Commission a film, a photography shoot or a product build. Get in touch by email, Instagram, LinkedIn or Behance.",
+      "Contact Sharan M about Creative Technologist roles in Dubai, AI tools, film production and product work.",
     image: "/og/home.png",
     changeFrequency: "yearly",
     priority: 0.7,
@@ -345,13 +345,13 @@ export function dynamicPages(): PageSeo[] {
  */
 export const PAGE_IMAGES: Partial<Record<PageKey, { url: string; title: string }[]>> = {
   home: [
-    { url: "/portfolio/sharan-white-suit.webp", title: "Sharan — filmmaker, designer and product builder" },
-    { url: "/portfolio/lapse.jpg", title: "Lapse — a Malayalam short film directed by Sharan" },
+    { url: "/portfolio/sharan-white-suit.webp", title: "Sharan – filmmaker, designer and product builder" },
+    { url: "/portfolio/lapse.jpg", title: "Lapse – a Malayalam short film directed by Sharan" },
     { url: "/portfolio/photography-03.webp", title: "Portrait photography by Sharan" },
   ],
   portfolio: [
-    { url: "/portfolio/lapse.jpg", title: "Lapse — a Malayalam short film directed by Sharan" },
-    { url: "/portfolio/shaivi.jpg", title: "Shaivi Chavann — trailer" },
+    { url: "/portfolio/lapse.jpg", title: "Lapse – a Malayalam short film directed by Sharan" },
+    { url: "/portfolio/shaivi.jpg", title: "Shaivi Chavann – trailer" },
     { url: "/portfolio/photography-01.webp", title: "Photography portfolio by Sharan" },
     { url: "/portfolio/photography-03.webp", title: "Portrait photography by Sharan" },
   ],

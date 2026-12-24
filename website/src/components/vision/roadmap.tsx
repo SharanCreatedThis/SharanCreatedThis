@@ -2,7 +2,7 @@
 import { ScanFace, ShieldCheck, FolderLock, Monitor, ArrowUpRight } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 const roadmap = [
- { name: 'Vision Unlock', status: 'Available', icon: ScanFace, text: 'The first chapter. Face recognition, made for Mac.', note: 'In the current app · public download coming soon' },
+ { name: 'Vision Unlock', status: 'Available', icon: ScanFace, text: 'The first chapter. Face recognition, made for Mac.', note: 'Vision 1.1 · See the setup guide' },
  { name: 'Vision Guard', status: 'Coming soon', icon: ShieldCheck, text: 'A quieter kind of peace of mind. Lock when you leave.', note: 'In development' },
  { name: 'Vision Vault', status: 'Coming soon', icon: FolderLock, text: 'Your apps and files. A more personal layer of access.', note: 'In development' },
  { name: 'Windows Version', status: 'Future', icon: Monitor, text: 'A wider horizon for a more natural way in.', note: 'Future direction · no release date announced' },

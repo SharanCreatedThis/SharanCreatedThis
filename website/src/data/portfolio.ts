@@ -1,6 +1,6 @@
 export const profile = {
   name: "Sharan",
-  role: "Creative Technologist",
+  role: "Creative Technologist & AI Creator",
   instagram: "https://www.instagram.com/sharan.created.this/",
   email: "swarnsharan@gmail.com",
   linkedin: "https://www.linkedin.com/in/sharan-created-this/",
@@ -54,16 +54,16 @@ export const projects = [
     type: "Film",
     tone: "stone",
     image: "",
-    url: "",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7372579304813056000/",
   },
   {
     id: "mastery",
-    title: "Mastery S2",
+    title: "Celebrating Mastery",
     category: "Editorial",
     type: "Series",
     tone: "mastery",
     image: "",
-    url: "",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7420439431544852481/",
   },
   {
     id: "design-district",
@@ -96,7 +96,7 @@ export const projects = [
     id: "stem",
     title: "STEM Stories",
     category: "Documentary",
-    type: "Film",
+    type: "Podcast",
     tone: "stem",
     image: "",
     url: "",
@@ -105,8 +105,8 @@ export const projects = [
 export const metrics = [
   { value: 180, suffix: "+", label: "Films & videos" },
   { value: 20, suffix: "+", label: "Indian states" },
-  { value: 100, suffix: "+", label: "Productions / year" },
-  { value: 7, suffix: "–8", label: "Shoots / month" },
+  { value: 100, suffix: "+", label: "StoneX projects" },
+  { value: 7, suffix: "–8", label: "Shoots / month at StoneX" },
   { value: 4, suffix: "+", label: "Years of creating" },
   { value: 30, suffix: "", label: "Podcast episodes" },
 ];
@@ -116,19 +116,23 @@ export const journey = [
     text: "Learning to see. Form, texture, and the details that make something feel different.",
   },
   {
-    title: "Video Producer",
-    text: "Taking stories into the world. People, places, and productions across India.",
+    title: "Creative Head",
+    text: "At AeroBay, I produced 30 episodes of STEM Stories and made more than 50 school lab videos.",
   },
   {
-    title: "Creative Head",
-    text: "Connecting the idea to the bigger picture. Bringing people and disciplines together.",
+    title: "Video Producer",
+    text: "At StoneX Global, I directed Stone Portraits across six cities and led production for Mastery Season 2.",
   },
   {
     title: "Creative Director",
     text: "Giving stories a point of view. From the first thought to the final frame.",
   },
   {
-    title: "Creative Technologist",
-    text: "Making the next thing. Films, experiences, and software with a human touch.",
+    title: "App Developer",
+    text: "I built Hangly for Mac and Windows around the way a charm swings when you nudge it.",
+  },
+  {
+    title: "Creative Technologist & AI Creator",
+    text: "I build AI tools and experiment with computer vision. Vision explores face recognition on the Mac.",
   },
 ];

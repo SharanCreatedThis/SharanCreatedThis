@@ -42,8 +42,8 @@ type Snapshot = { totalInstalls?: number; activeUsers1d?: number; activeUsers7d?
 
 const LIVE_EVERY_MS = 15 * 60 * 1000;
 const nf = new Intl.NumberFormat("en-IN");
-const fmt = (n: number | undefined | null) => (n == null ? "—" : nf.format(n));
-const pct = (n: number | undefined | null, digits = 1) => (n == null ? "—" : `${n.toFixed(digits)}%`);
+const fmt = (n: number | undefined | null) => (n == null ? "–" : nf.format(n));
+const pct = (n: number | undefined | null, digits = 1) => (n == null ? "–" : `${n.toFixed(digits)}%`);
 const share = (part: number, whole: number) => (whole > 0 ? (part / whole) * 100 : 0);
 const regionNames = typeof Intl !== "undefined" && "DisplayNames" in Intl
   ? new Intl.DisplayNames(["en"], { type: "region" }) : null;
@@ -57,7 +57,7 @@ const compareVersions = (a: string, b: string) => {
   return 0;
 };
 const ago = (then: Date | null, now: number) => {
-  if (!then) return "—";
+  if (!then) return "–";
   const s = Math.max(0, Math.round((now - then.getTime()) / 1000));
   if (s < 60) return `${s}s ago`;
   const m = Math.floor(s / 60);
@@ -72,7 +72,7 @@ const until = (due: number, now: number) => {
   return s >= 0 ? `in ${span(s)}` : `overdue by ${span(-s)}`;
 };
 const when = (t: Timestamp | null | undefined) =>
-  t ? t.toDate().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "medium" }) : "—";
+  t ? t.toDate().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "medium" }) : "–";
 
 export default function Dashboard() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
@@ -162,7 +162,7 @@ function Body({ s, snap, now }: { s: Latest; snap: Snapshot | null; now: number 
         </div>
         <dl className="adm-meta">
           <div><dt>Last liveStats run</dt><dd>{ago(generated, now)}</dd></div>
-          <div><dt>Next run</dt><dd>{generated ? until(generated.getTime() + LIVE_EVERY_MS, now) : "—"}</dd></div>
+          <div><dt>Next run</dt><dd>{generated ? until(generated.getTime() + LIVE_EVERY_MS, now) : "–"}</dd></div>
           <div><dt>Nightly scan (geography, retention)</dt><dd>{when(s.computedAt)}</dd></div>
           <div><dt>Source</dt><dd>Firestore aggregation counts</dd></div>
         </dl>
@@ -197,7 +197,7 @@ function Body({ s, snap, now }: { s: Latest; snap: Snapshot | null; now: number 
 
       <h2 className="adm-h2">Version adoption</h2>
       <div className="adm-cards three">
-        <Card label={`Latest · ${s.latestVersion ?? "—"}`} value={fmt(s.latestVersionUsers)} sub={`${pct(s.latestVersionPercent)} adoption`} />
+        <Card label={`Latest · ${s.latestVersion ?? "–"}`} value={fmt(s.latestVersionUsers)} sub={`${pct(s.latestVersionPercent)} adoption`} />
         <Card label="Not on the latest" value={fmt(s.outdatedUsers)} sub={pct(s.outdatedUsersPercent)} />
         <Card label="Versions in use" value={fmt(versions.filter((v) => v.value !== "other").length)} />
       </div>
